@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:44:51+00:00",
+ "generated_at": "2026-12-02T03:19:31+00:00",
  "people": [
   {
    "name": "Mouxiang Chen",
@@ -156,7 +156,14 @@
    "url": "https://feng-hong.github.io/research/",
    "desc": "Researcher at Qwen Business Unit",
    "section": "🤖 LLM & Agent",
-   "fields": null
+   "fields": {
+    "title": "Feng Hong (洪峰)",
+    "meta": "",
+    "h1": [
+     "Feng Hong 「洪峰」"
+    ],
+    "intro": "Feng Hong (洪峰) News 2026 2 papers are accepted to NeurIPS 2026 . 1 paper is accepted to TMLR 2026 . 1 paper is accepted to CVPR 2026 . 2 papers are accepted to ICLR 2026 , including 1 Oral . 1 paper is accepted to MLJ 2026 . 2025 1 paper is accepted to NeurIPS 2025 ER Workshop Spotlight . 2 papers are accepted to NeurIPS 2025 . 1 paper is accepted to ICCV 2025 . 1 paper is accepted to MLJ 2025 . 1 paper is accepted to IJCAI 2025 GAAMAL Workshop . 2024 1 paper is accepted to NeurIPS 2024 . 1 pape"
+   }
   },
   {
    "name": "Jinyi Hu",
@@ -689,11 +696,11 @@
    "section": "🤖 LLM & Agent",
    "fields": {
     "title": "Xuanming Zhang — Worldeology",
-    "meta": "Xuanming Zhang is the Co-Founder and Chief Cognitive Scientist of AlpsLab, working on Cognitive AI and the next generation of foundation models.",
+    "meta": "Xuanming Zhang is the Co-Founder and Chief Cognitive Scientist of AlpsLab, working on Cognitive Architecture and Interactive Intelligence.",
     "h1": [
      "Xuanming Zhang"
     ],
-    "intro": "Xuanming Zhang — Worldeology Skip to content Worldeology / Faculty Co-Founder & Chief Cognitive Scientist of AlpsLab · Founder of Worldeology Xuanming Zhang zhangxm@worldeology.com Google Scholar GitHub X / Twitter LinkedIn Xuanming Zhang is the Co-Founder and Chief Cognitive Scientist of AlpsLab , focused on Cognitive AI and the next generation of foundation models . “The measure of intelligence is the ability to change.” Inspired by Albert Einstein, he asks how AI can evolve from generating an"
+    "intro": "Xuanming Zhang — Worldeology Skip to content Worldeology / Faculty Co-Founder & Chief Cognitive Scientist of AlpsLab · Founder of Worldeology Xuanming Zhang zhangxm@worldeology.com Google Scholar GitHub X / Twitter LinkedIn Xuanming Zhang is the Co-Founder and Chief Cognitive Scientist of AlpsLab , focused on Cognitive Architecture and Interactive Intelligence . “The measure of intelligence is the ability to change.” Inspired by Albert Einstein, he asks how AI can evolve from generating answers "
    }
   },
   {
