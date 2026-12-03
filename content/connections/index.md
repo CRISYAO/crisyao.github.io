@@ -101,9 +101,9 @@ layout: page
 - [Ran Yi](https://yiranran.github.io/) - Associate Professor at SJTU
 - [Tan Yue](https://tanyuepage.github.io/) - Associate Researcher at PKU
 - [Jiasheng Zhang](https://www.linkedin.com/in/jiasheng-alex-zhang-821840212/) - Founder and CEO at Philo AI
+- [Jinlu Zhang](https://jinluzhang.site/) - Ph.D. student at PKU
 - [Yifan Zhang](https://yfzhang114.github.io/) - Ph.D. student at CASIA
 - [Yifei Zhang](https://yifeiacc.github.io/Lab/) - Professor at NWPU
-- [Jinlu Zhang](https://jinluzhang.site/) - Ph.D. student at PKU
 - [Zhuoyang Zhao](https://zhuoyangz.com/) - Ph.D. student at MIT
 - [Aojun Zhou](https://scholar.google.com/citations?user=cC8lXi8AAAAJ&hl=zh-CN) - Tech Leader at Huawei Foundation Model Department
 
