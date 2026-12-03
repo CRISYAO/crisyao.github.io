@@ -71,6 +71,7 @@ layout: page
 
 ## 🎨 Multi-modal AI
 
+- [Junsong Chen](https://junsongc.top/) - Ph.D. student at HKU
 - [Qinyuan Cheng](https://xiami2019.github.io/) - CTO at mosi.ai
 - [Nan Duan](https://nanduan.github.io/) - Deputy Director at JD Future Academy
 - [Junlin Han](https://junlinhan.github.io/) - Researcher at FAIR
@@ -111,7 +112,6 @@ layout: page
 - [Dongqi Cai](https://www.caidongqi.com/) - Assistant Professor at NJU
 - [Jingwei Cai](https://jingweicai.github.io/) - Researcher at Seed
 - [Mengzhao Chen](https://chenmnz.github.io/) - Ph.D. student at HKU
-- [Junsong Chen](https://junsongc.top/) - Ph.D. student at HKU
 - [Cong Li](https://leesou.github.io/) - Ph.D. student at PKU
 - [Luyao Ren](https://luyaor.github.io/) - Head of Infra at NEO Lab
 - [Hengrui Wang](https://hengrui1230.github.io/) - Researcher at DeepSeek
