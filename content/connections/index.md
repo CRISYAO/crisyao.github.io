@@ -102,6 +102,7 @@ layout: page
 - [Jiasheng Zhang](https://www.linkedin.com/in/jiasheng-alex-zhang-821840212/) - Founder and CEO at Philo AI
 - [Yifan Zhang](https://yfzhang114.github.io/) - Ph.D. student at CASIA
 - [Yifei Zhang](https://yifeiacc.github.io/Lab/) - Professor at NWPU
+- [Jinlu Zhang](https://jinluzhang.site/) - Ph.D. student at PKU
 - [Zhuoyang Zhao](https://zhuoyangz.com/) - Ph.D. student at MIT
 - [Aojun Zhou](https://scholar.google.com/citations?user=cC8lXi8AAAAJ&hl=zh-CN) - Tech Leader at Huawei Foundation Model Department
 
@@ -160,5 +161,5 @@ layout: page
 
 *Listed in alphabetical order by family name.*
 
- *Last updated: November 12, 2026*
+ *Last updated: December 3, 2026*
 
