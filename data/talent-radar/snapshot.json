@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-02T03:19:31+00:00",
+ "generated_at": "2026-12-03T08:00:47+00:00",
  "people": [
+  {
+   "name": "Mengzhao Chen",
+   "url": "https://chenmnz.github.io/",
+   "desc": "Ph.D. student at HKU",
+   "section": "🤖 LLM & Agent",
+   "fields": {
+    "title": "MengzhaoChen's Homepage--陈锰钊的个人主页",
+    "meta": "Mengzhao chen's home page",
+    "h1": [
+     "Mengzhao Chen 陈锰钊"
+    ],
+    "intro": "MengzhaoChen's Homepage--陈锰钊的个人主页 Mengzhao Chen 陈锰钊 Second-year Ph.D. Student Department of Computer Science, The University of Hong Kong Email: chenmnz@connect.hku.hk WeChat ID: chenmnz1 (添加请注明来意) [Github] [Scholar] About Me [back top] I am currently a second-year Ph.D. student in the University of Hong Kong, fortunately supervised by Prof. Ping Luo at the MMLAB@HKU . Earlier, I received the master and bachelor degree from MAC@XMU , Xiamen University, and advised by Prof. Rongrong Ji . My resea"
+   }
+  },
   {
    "name": "Mouxiang Chen",
    "url": "https://me.keytoix.vip/",
@@ -736,14 +750,14 @@
    "section": "🤖 LLM & Agent",
    "fields": {
     "title": "Yudong Zhang - Homepage",
-    "meta": "Pre-training Algorithm Researcher at Baidu ERNIE Team",
+    "meta": "Pre-training Algorithm Researcher at Ant Group Ling Team",
     "h1": [
      "About Me",
      "📖 Education",
      "🔥 News",
      "💻 Work Experience"
     ],
-    "intro": "Yudong Zhang - Homepage Yudong Zhang 张宇东 Pre-training Algorithm Researcher at Baidu ERNIE Team Beijing, China Email LinkedIn DBLP Github Google Scholar ORCID About Me I am Yudong Zhang (张宇东), a researcher on large language model pre-training at Baidu’s ERNIE Team. I earned my Ph.D. degree from the Department of Electronic Engineering , Tsinghua University in 2026 under the supervision of Professor Yu Wang (汪玉) , affiliated with the NICS-EFC Laboratory . I received my Bachelor’s degree from the s"
+    "intro": "Yudong Zhang - Homepage Yudong Zhang 张宇东 Pre-training Algorithm Researcher at Ant Group Ling Team Beijing, China Email LinkedIn DBLP Github Google Scholar ORCID About Me I am Yudong Zhang (张宇东), a researcher on large language model pre-training at Ant Group’s Ling Team. I earned my Ph.D. degree from the Department of Electronic Engineering , Tsinghua University in 2026 under the supervision of Professor Yu Wang (汪玉) , affiliated with the NICS-EFC Laboratory . I received my Bachelor’s degree from"
    }
   },
   {
@@ -756,6 +770,20 @@
     "meta": "",
     "h1": [],
     "intro": "Homepage - Zheng Zhao Zheng Zhao PhD Graduate University of Edinburgh I received my PhD in Natural Language Processing from the University of Edinburgh, as part of the UKRI Centre for Doctoral Training. My PhD was supervised by Shay Cohen and Bonnie Webber . I was affiliated with the Institute for Language, Cognition and Computation (ILCC) in the School of Informatics, and was an active member of The Cohort and EdinburghNLP research groups. My doctoral research focuses on uncovering and understa"
+   }
+  },
+  {
+   "name": "Junsong Chen",
+   "url": "https://junsongc.top/",
+   "desc": "Ph.D. student at HKU",
+   "section": "🎨 Multi-modal AI",
+   "fields": {
+    "title": "Junsong Chen | Nvidia",
+    "meta": "The homepage for Junsong Chen",
+    "h1": [
+     "Junsong Chen"
+    ],
+    "intro": "Junsong Chen | Nvidia Generative Models · Efficient Inference · AI Agents About Me I am currently a research intern at NVIDIA Research supervised by Dr. Enze Xie and Prof. Song Han . I am also a Ph.D. student in MMLab at The University of Hong Kong under the supervision of Prof. Ping Luo . Previously, I have received my M.Phil. degree from IIAU Lab, advised by Prof. Huchuan Lu . My research area is the intersection of AIGC and machine learning, especially algorithm and system co-design for gener"
    }
   },
   {
@@ -1143,6 +1171,18 @@
    "fields": null
   },
   {
+   "name": "Jinlu Zhang",
+   "url": "https://jinluzhang.site/",
+   "desc": "Ph.D. student at PKU",
+   "section": "🎨 Multi-modal AI",
+   "fields": {
+    "title": "Jinlu Zhang",
+    "meta": "",
+    "h1": [],
+    "intro": "Jinlu Zhang Jinlu Zhang (张金禄) Email / CV / Google Scholar / LinkedIn / Twitter / Github Jinlu Zhang is a final-yeal Ph.D. student in CFCS, School of Computer Science, Peking University , supervised by Prof. Yizhou Wang . Before that, he obtained a Master's degree in 2023 from State Key Laboratory at Wuhan University, supervised by Prof. Zhigang Tu and Prof. Junsong Yuan . 🔥 I will graduate in the middle of 2027, and am currently seeking research positions or postdoc. Welcome to contact me. My cu"
+   }
+  },
+  {
    "name": "Yifan Zhang",
    "url": "https://yfzhang114.github.io/",
    "desc": "Ph.D. student at CASIA",
@@ -1219,20 +1259,6 @@
      "Jingwei Cai"
     ],
     "intro": "Jingwei Cai I received my Ph.D. in Computer Systems Architecture from the Institute for Interdisciplinary Information Sciences (IIIS), Tsinghua University in 2026, under the supervision of Prof. Kaisheng Ma. During my Ph.D., I worked on DNN accelerator architecture and compiler design for 2.5D/3D/wafer-scale chiplets, wafer-scale silicon photonic computing, recommendation-system acceleration, and cloud LLM inference optimization. I am currently with the Heterogeneous Computing team at ByteDance "
-   }
-  },
-  {
-   "name": "Mengzhao Chen",
-   "url": "https://chenmnz.github.io/",
-   "desc": "Ph.D. student at HKU",
-   "section": "🔧 AI Infrastructure",
-   "fields": {
-    "title": "MengzhaoChen's Homepage--陈锰钊的个人主页",
-    "meta": "Mengzhao chen's home page",
-    "h1": [
-     "Mengzhao Chen 陈锰钊"
-    ],
-    "intro": "MengzhaoChen's Homepage--陈锰钊的个人主页 Mengzhao Chen 陈锰钊 Second-year Ph.D. Student Department of Computer Science, The University of Hong Kong Email: chenmnz@connect.hku.hk WeChat ID: chenmnz1 (添加请注明来意) [Github] [Scholar] About Me [back top] I am currently a second-year Ph.D. student in the University of Hong Kong, fortunately supervised by Prof. Ping Luo at the MMLAB@HKU . Earlier, I received the master and bachelor degree from MAC@XMU , Xiamen University, and advised by Prof. Rongrong Ji . My resea"
    }
   },
   {
@@ -1606,11 +1632,11 @@
    "section": "🤖 Embodied AI",
    "fields": {
     "title": "Wanpeng Zhang (张万鹏)",
-    "meta": "I am a Partner and Head of Post-Training at BeingBeyond, a startup focused on building foundation models for embodied intelligence, where I lead research on robotics post-training and infrastructure.",
+    "meta": "I am a co-founder of BeingBeyond, a startup building foundation models for embodied intelligence, where I lead post-training, agentic systems, and infrastructure.",
     "h1": [
      "Wanpeng Zhang (张万鹏)"
     ],
-    "intro": "Wanpeng Zhang (张万鹏) Wanpeng Zhang (张万鹏) I am a Partner and Head of Post-Training at BeingBeyond , a startup focused on building foundation models for embodied intelligence, where I lead research on robotics post-training and infrastructure. I work closely with Sipeng Zheng and Chaoyi Xu . I received my Ph.D. in Computer Science from Peking University in 2026, where I was advised by Prof. Zongqing Lu . Before that, I received my Master's degree in Computer Science from Tsinghua University in 2022"
+    "intro": "Wanpeng Zhang (张万鹏) Wanpeng Zhang (张万鹏) I am a co-founder of BeingBeyond , a startup building foundation models for embodied intelligence, where I lead post-training, agentic systems, and infrastructure. I work closely with Sipeng Zheng and Chaoyi Xu . I received my Ph.D. in Computer Science from Peking University in 2026, where I was advised by Prof. Zongqing Lu . Before that, I received my master's degree in Computer Science from Tsinghua University in 2022 and my bachelor's degree in Mathemat"
    }
   },
   {
