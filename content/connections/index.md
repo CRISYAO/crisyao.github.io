@@ -12,6 +12,7 @@ layout: page
 
 ## 🤖 LLM & Agent
 
+- [Mengzhao Chen](https://chenmnz.github.io/) - Ph.D. student at HKU
 - [Mouxiang Chen](https://me.keytoix.vip/) - Researcher at Qwen
 - [Jiale Cheng](https://scholar.google.com/citations?user=WcAly8wAAAAJ&hl=zh-CN) - Ph.D. student at THU
 - [Zerui Cheng](https://www.zerui-cheng.com/) - Ph.D. student at Princeton
@@ -111,7 +112,6 @@ layout: page
 
 - [Dongqi Cai](https://www.caidongqi.com/) - Assistant Professor at NJU
 - [Jingwei Cai](https://jingweicai.github.io/) - Researcher at Seed
-- [Mengzhao Chen](https://chenmnz.github.io/) - Ph.D. student at HKU
 - [Cong Li](https://leesou.github.io/) - Ph.D. student at PKU
 - [Luyao Ren](https://luyaor.github.io/) - Head of Infra at NEO Lab
 - [Hengrui Wang](https://hengrui1230.github.io/) - Researcher at DeepSeek
