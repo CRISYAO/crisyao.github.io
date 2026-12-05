@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:00:47+00:00",
+ "generated_at": "2026-12-05T15:51:15+00:00",
  "people": [
   {
    "name": "Mengzhao Chen",
@@ -757,7 +757,7 @@
      "🔥 News",
      "💻 Work Experience"
     ],
-    "intro": "Yudong Zhang - Homepage Yudong Zhang 张宇东 Pre-training Algorithm Researcher at Ant Group Ling Team Beijing, China Email LinkedIn DBLP Github Google Scholar ORCID About Me I am Yudong Zhang (张宇东), a researcher on large language model pre-training at Ant Group’s Ling Team. I earned my Ph.D. degree from the Department of Electronic Engineering , Tsinghua University in 2026 under the supervision of Professor Yu Wang (汪玉) , affiliated with the NICS-EFC Laboratory . I received my Bachelor’s degree from"
+    "intro": "Yudong Zhang - Homepage Yudong Zhang 张宇东 Pre-training Algorithm Researcher at Ant Group Ling Team Beijing, China Pre-training Algorithm Researcher at Ant Group Ling Team Beijing, China Email LinkedIn DBLP GitHub Google Scholar ORCID About Me I am Yudong Zhang (张宇东), a researcher on large language model pre-training at Ant Group’s Ling Team. I earned my Ph.D. degree from the Department of Electronic Engineering , Tsinghua University in 2026 under the supervision of Professor Yu Wang (汪玉) , affili"
    }
   },
   {
@@ -1217,13 +1217,11 @@
    "section": "🎨 Multi-modal AI",
    "fields": {
     "title": "Zhuoyang Zhang",
-    "meta": "Zhuoyang Zhang is a Ph.D. student at MIT EECS working on vision-centric efficient machine learning and foundation models.",
+    "meta": "",
     "h1": [
-     "Publication",
-     "Academic Service",
-     "Experience"
+     "Zhuoyang Zhang"
     ],
-    "intro": "Zhuoyang Zhang Zhuoyang Zhang 张焯扬 I'm a second-year Ph.D. student at MIT EECS , advised by Prof. Song Han . I am currently an intern at Physical Intelligence . I am mainly interested in vision-centric efficient machine learning, especially for foundation models. Previously, I obtained my Bachelor's degree in computer science from Yao Class , Tsinghua University . During my undergraduate study, I was fortunate to work with Prof. Li Yi and Prof. Hao Su on 3D computer vision. I got a gold medal at "
+    "intro": "Zhuoyang Zhang Papers Training Reasoning Models in Simulation to Natively Use Real Robots Jiaming Tang * , Zhuoyang Zhang * , Junxian Guo * , Fangzhou Zhao, Yilong Zhao, 5 more , Song Han Jiaming Tang * , Zhuoyang Zhang * , Junxian Guo * , Fangzhou Zhao, Yilong Zhao, Zekai Li, Xingyang Li, Yuyang Zhao, Song Bian, Zhijian Liu, Song Han Preprint 2026 Blog Paper Code Model ForeAct: Steering Your VLA with Efficient Visual Foresight Planning Zhuoyang Zhang * , Shang Yang * , Qinghao Hu, Luke J. Huang"
    }
   },
   {
@@ -1537,7 +1535,7 @@
     "title": "Yanjiang Guo",
     "meta": "",
     "h1": [],
-    "intro": "Yanjiang Guo Yanjiang Guo Hi! I am a final year PhD student in Computer Science at Tsinghua University , advised by Prof. Jianyu Chen . I received my bachelor's degree in EE also from Tsinghua University in 2022 . From March 2025 to Jan. 2026, I was fortunate to visit Stanford University and work with Prof. Chelsea Finn , founder of Physical Intelligence . My research focuses on building Physical AI that can learn and perform a wide range of tasks in the real world. I explore how pretrained foun"
+    "intro": "Yanjiang Guo Yanjiang Guo Hi! I am a final year PhD student in Computer Science at Tsinghua University , advised by Prof. Jianyu Chen . I received my bachelor's degree in EE also from Tsinghua University in 2022 . From March 2025 to Jan. 2026, I was fortunate to visit Stanford University and work with Prof. Chelsea Finn , founder of Physical Intelligence . My research focuses on building Physical AI that can perform a wide range of tasks in the real world. My representative works include: Scalin"
    }
   },
   {
