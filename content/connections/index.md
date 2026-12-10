@@ -67,7 +67,7 @@ layout: page
 - [Xuanming Zhang](https://worldeology.com/faculty/zhangxm/) - Co-Founder and Chief Cognitive Scientist at AlpsLab
 - [Yakun Zhang](https://yakzhang.github.io/index.html) - Associate Professor at HIT
 - [Yichi Zhang](https://zycheiheihei.github.io/) - Ph.D. student at THU
-- [Yudong Zhang](https://yudongzhang.com/) - Researcher at Baidu
+- [Yudong Zhang](https://yudongzhang.com/) - Researcher at Ant Group
 - [Zheng Zhao](https://zsquaredz.github.io/) - Ph.D. student at Edinburgh
 
 ## 🎨 Multi-modal AI
@@ -162,5 +162,5 @@ layout: page
 
 *Listed in alphabetical order by family name.*
 
- *Last updated: December 3, 2026*
+ *Last updated: December 9, 2026*
 
