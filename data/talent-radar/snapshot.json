@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:30:39+00:00",
+ "generated_at": "2026-12-10T23:18:30+00:00",
  "people": [
   {
    "name": "Mengzhao Chen",
@@ -746,7 +746,7 @@
   {
    "name": "Yudong Zhang",
    "url": "https://yudongzhang.com/",
-   "desc": "Researcher at Baidu",
+   "desc": "Researcher at Ant Group",
    "section": "🤖 LLM & Agent",
    "fields": {
     "title": "Yudong Zhang - Homepage",
@@ -824,7 +824,7 @@
     "h1": [
      "Junlin Han"
     ],
-    "intro": "Junlin Han Junlin Han Member of Technical Staff, AMI Labs Email: junlinhcv@gmail.com · junlin@amilabs.xyz · junlin.han@eng.ox.ac.uk GitHub CV Google Scholar Twitter/X Profile Welcome to my website. I am a Member of Technical Staff at AMI Labs , where I work on pre-training and the capabilities of world models. I did my PhD in the Torr Vision Group at the University of Oxford , advised by Prof. Philip Torr . During my PhD, I spent three years at Meta (FAIR and GenAI) as a joint PhD student workin"
+    "intro": "Junlin Han Junlin Han Member of Technical Staff, AMI Labs Email: junlinhcv@gmail.com · junlin@amilabs.xyz · junlin.han@eng.ox.ac.uk GitHub CV Google Scholar Twitter/X Profile I am a Member of Technical Staff at AMI Labs , where I work on pre-training and the capabilities of world models. While pursuing my DPhil at Oxford with Philip Torr , I spent three years at Meta, working with Mike Lewis at FAIR and Filippos Kokkinos in GenAI. At FAIR, I studied multimodal pre-training ( Physics of Multimoda"
    }
   },
   {
@@ -968,7 +968,7 @@
     "h1": [
      "Yu Shang 商宇"
     ],
-    "intro": "Yu Shang · 商宇 Yu Shang 商宇 I am a researcher at Tongyi Lab (Wan Team) , Alibaba Group. Before that, I received my Ph.D. and B.E. degrees in the Department of Electronic Engineering from Tsinghua University, and a second B.E. degree from the School of Economics and Management at Tsinghua University. My current research focuses on video understanding , video generation and world model . Email Google Scholar GitHub Project Wan 3.0 Wan3.0 Wan Team An all-in-one video generation model with native 30-s"
+    "intro": "Yu Shang · 商宇 Yu Shang 商宇 I am a researcher at Tongyi Lab , Alibaba Group. Before that, I received my Ph.D. in 2026 and my B.E. in 2021 from the Department of Electronic Engineering at Tsinghua University, and a second B.E. in 2021 from its School of Economics and Management . My current research focuses on video understanding , video generation and world model . Email Google Scholar GitHub Project Watch on HappyWan HappyWan HappyWan Team Up to 45 seconds in one pass with up to 70 multimodal ref"
    }
   },
   {
