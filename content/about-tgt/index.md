@@ -42,6 +42,12 @@ date: 2026-03-30
 .tgt-p{display:grid;grid-template-columns:1fr 132px 66px;gap:14px;align-items:center;padding:11px 16px;text-decoration:none;border-bottom:0.5px solid var(--color-border-tertiary,rgba(128,128,128,.14));transition:background .15s}
 .tgt-p:last-child{border-bottom:none}
 .tgt-p:hover{background:var(--color-background-secondary,#fafaf8);text-decoration:none}
+.tgt-fold{margin:0}
+.tgt-fold summary{list-style:none;cursor:pointer;font-size:11.5px;color:#185FA5;padding:9px 16px 7px;display:flex;align-items:center;gap:4px}
+.tgt-fold summary::-webkit-details-marker{display:none}
+.tgt-fold summary::before{content:"▸";font-size:10px;transition:transform .15s}
+.tgt-fold[open] summary::before{transform:rotate(90deg)}
+.tgt-fold summary:hover{background:var(--color-background-secondary,#fafaf8)}
 .tgt-pt{font-size:13.5px;line-height:1.45;color:var(--color-text-primary,#1a1a18)}
 .tgt-pv{font-size:11px;color:var(--color-text-secondary,#6b6b67);text-align:right;white-space:nowrap;letter-spacing:.01em}
 .tgt-pr{justify-self:end;font-size:10.5px;padding:2px 8px;border-radius:4px;font-weight:600;white-space:nowrap}
@@ -157,21 +163,24 @@ date: 2026-03-30
             <span class="tgt-pv">CVPR 2026<br><span style="opacity:.65">Mar 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2602.02033" target="_blank">
+          <details class="tgt-fold">
+            <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2602.02033" target="_blank">
             <span class="tgt-pt"><strong>OSMF</strong> — One Size, Many Fits: Aligning Diverse Group-Wise Click Preferences in Large-Scale Advertising Image Generation</span>
             <span class="tgt-pv">CIKM 2026<br><span style="opacity:.65">Feb 2026</span></span>
             <span class="tgt-pr rank-b">CCF-B</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2512.22310" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2512.22310" target="_blank">
             <span class="tgt-pt"><strong>MoFu</strong>: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation</span>
             <span class="tgt-pv">AAAI 2026<br><span style="opacity:.65">Dec 2025</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2512.21921" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2512.21921" target="_blank">
             <span class="tgt-pt"><strong>AutoPP</strong>: Towards Automated Product Poster Generation and Optimization</span>
             <span class="tgt-pv">AAAI 2026<br><span style="opacity:.65">Dec 2025</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
+          </details>
         </div>
       </div>
 
@@ -191,31 +200,34 @@ date: 2026-03-30
             <span class="tgt-pv">SOSP 2026<br><span style="opacity:.65">Sep 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2609.36433" target="_blank">
+          <details class="tgt-fold">
+            <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2609.36433" target="_blank">
             <span class="tgt-pt"><strong>RA-CFGCache</strong>: From Branch-Level Criteria to Guided-Risk Control under Classifier-Free Guidance</span>
             <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Sep 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2606.23087" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2606.23087" target="_blank">
             <span class="tgt-pt"><strong>FlowTrain</strong>: Flow-Based Decoupled Training for Industrial-Grade Vision-Language Models</span>
             <span class="tgt-pv">EMNLP 2026 (Industry)<br><span style="opacity:.65">Jun 2026</span></span>
             <span class="tgt-pr rank-b">CCF-B</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2604.06956" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2604.06956" target="_blank">
             <span class="tgt-pt"><strong>NestPipe</strong>: Large-Scale Recommendation Training on 1,500+ Accelerators via Nested Pipelining</span>
             <span class="tgt-pv">AAAI 2027<br><span style="opacity:.65">Apr 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2602.09578" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2602.09578" target="_blank">
             <span class="tgt-pt"><strong>FlexMARL</strong>: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning</span>
             <span class="tgt-pv">ATC 2026<br><span style="opacity:.65">Feb 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2510.14686" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2510.14686" target="_blank">
             <span class="tgt-pt"><strong>xLLM</strong> Technical Report</span>
             <span class="tgt-pv">arXiv 2510.14686<br><span style="opacity:.65">Oct 2025</span></span>
             <span class="tgt-pr rank-n">技术报告</span>
           </a>
+          </details>
         </div>
       </div>
 
@@ -235,21 +247,24 @@ date: 2026-03-30
             <span class="tgt-pv">arXiv 2611.14009<br><span style="opacity:.65">Nov 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2609.38974" target="_blank">
+          <details class="tgt-fold">
+            <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2609.38974" target="_blank">
             <span class="tgt-pt"><strong>RealWorldShop</strong>: Benchmarking and Improving Conversational Shopping Agents in Real-World E-commerce</span>
             <span class="tgt-pv">EMNLP 2026 Findings<br><span style="opacity:.65">Sep 2026</span></span>
             <span class="tgt-pr rank-b">CCF-B</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2609.34422" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2609.34422" target="_blank">
             <span class="tgt-pt"><strong>CAMG-RL</strong> — Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning</span>
             <span class="tgt-pv">arXiv 2609.34422<br><span style="opacity:.65">Sep 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2608.09282" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2608.09282" target="_blank">
             <span class="tgt-pt"><strong>ComboShoppingBench</strong>: Evaluating LLM Agents for Budget-Constrained Basket Shopping with Coupons</span>
             <span class="tgt-pv">arXiv 2608.09282<br><span style="opacity:.65">Aug 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
+          </details>
         </div>
       </div>
 
@@ -269,26 +284,29 @@ date: 2026-03-30
             <span class="tgt-pv">NeurIPS 2026 Workshop<br><span style="opacity:.65">Dec 2026</span></span>
             <span class="tgt-pr rank-n">Workshop</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2610.34949" target="_blank">
+          <details class="tgt-fold">
+            <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2610.34949" target="_blank">
             <span class="tgt-pt"><strong>Info-GRPO</strong> — Correlation-Aware Exploration for Long-Trace Reasoning</span>
             <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Oct 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2605.13213" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2605.13213" target="_blank">
             <span class="tgt-pt"><strong>HAM³</strong>: Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning</span>
             <span class="tgt-pv">CVPR 2026<br><span style="opacity:.65">May 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2604.25602" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2604.25602" target="_blank">
             <span class="tgt-pt"><strong>OxyGent</strong>: Making Multi-Agent Systems Modular, Observable, and Evolvable via Oxy Abstraction</span>
             <span class="tgt-pv">ACL 2026 Demo<br><span style="opacity:.65">Apr 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2506.19500" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2506.19500" target="_blank">
             <span class="tgt-pt"><strong>NaviAgent</strong>: Graph-Driven Bilevel Planning for Scalable Tool Orchestration</span>
             <span class="tgt-pv">ICML 2026<br><span style="opacity:.65">Jun 2025</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
+          </details>
         </div>
       </div>
 
@@ -308,26 +326,29 @@ date: 2026-03-30
             <span class="tgt-pv">arXiv 2610.24738<br><span style="opacity:.65">Oct 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2610.13521" target="_blank">
+          <details class="tgt-fold">
+            <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2610.13521" target="_blank">
             <span class="tgt-pt"><strong>Road MOPD</strong> — Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation</span>
             <span class="tgt-pv">arXiv 2610.13521<br><span style="opacity:.65">Oct 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2607.00920" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2607.00920" target="_blank">
             <span class="tgt-pt"><strong>GMO-E²DIT</strong>: Grounded Multi-Operation Editing for E-Commerce Images</span>
             <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Jul 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2607.21694" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2607.21694" target="_blank">
             <span class="tgt-pt"><strong>Oxygen-TryOn</strong>: Fashion-Native Foundation Model for Any-item Virtual Try-On</span>
             <span class="tgt-pv">arXiv 2607.21694<br><span style="opacity:.65">Jul 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2605.13173" target="_blank">
+            <a class="tgt-p" href="https://arxiv.org/abs/2605.13173" target="_blank">
             <span class="tgt-pt"><strong>OxyEcomBench</strong>: Benchmarking Multimodal Foundation Models across E-Commerce Ecosystems</span>
             <span class="tgt-pv">arXiv 2605.13173<br><span style="opacity:.65">May 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
+          </details>
         </div>
       </div>
 
@@ -418,11 +439,14 @@ date: 2026-03-30
             <span class="tgt-pv">Preprints.org<br><span style="opacity:.65">Oct 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2501.15942" target="_blank">
+          <details class="tgt-fold">
+            <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2501.15942" target="_blank">
             <span class="tgt-pt"><strong>TimeHF</strong>: Billion-Scale Time Series Models Guided by Human Feedback</span>
             <span class="tgt-pv">arXiv 2501.15942<br><span style="opacity:.65">Jan 2025</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
+          </details>
         </div>
       </div>
 
