@@ -249,15 +249,15 @@ date: 2026-03-30
             <span class="tgt-pv">GitHub</span>
             <span class="tgt-pr rank-g" id="oxygent-stars">★ 2.1k</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2605.13213" target="_blank">
-            <span class="tgt-pt"><strong>HAM³</strong>: Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning</span>
-            <span class="tgt-pv">CVPR 2026<br><span style="opacity:.65">May 2026</span></span>
-            <span class="tgt-pr rank-a">CCF-A</span>
-          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2506.19846" target="_blank">
             <span class="tgt-pt"><strong>HiMA-Ecom</strong>: A Long-Horizon Memory Benchmark for Hierarchical Multi-Agent E-commerce Assistants</span>
             <span class="tgt-pv">NeurIPS 2026 Workshop<br><span style="opacity:.65">Dec 2026</span></span>
             <span class="tgt-pr rank-n">Workshop</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2605.13213" target="_blank">
+            <span class="tgt-pt"><strong>HAM³</strong>: Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning</span>
+            <span class="tgt-pv">CVPR 2026<br><span style="opacity:.65">May 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
           </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2604.25602" target="_blank">
             <span class="tgt-pt"><strong>OxyGent</strong>: Making Multi-Agent Systems Modular, Observable, and Evolvable via Oxy Abstraction</span>
@@ -283,11 +283,6 @@ date: 2026-03-30
             <span class="tgt-pv">arXiv 2612.16321<br><span style="opacity:.65">Dec 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2607.00920" target="_blank">
-            <span class="tgt-pt"><strong>GMO-E²DIT</strong>: Grounded Multi-Operation Editing for E-Commerce Images</span>
-            <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Jul 2026</span></span>
-            <span class="tgt-pr rank-a">CCF-A</span>
-          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2610.24738" target="_blank">
             <span class="tgt-pt"><strong>LayerEditor</strong>: Editing Images into Reusable Layers via Compositional Edit-Prior Distillation</span>
             <span class="tgt-pv">arXiv 2610.24738<br><span style="opacity:.65">Oct 2026</span></span>
@@ -297,6 +292,11 @@ date: 2026-03-30
             <span class="tgt-pt"><strong>Road MOPD</strong> — Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation</span>
             <span class="tgt-pv">arXiv 2610.13521<br><span style="opacity:.65">Oct 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2607.00920" target="_blank">
+            <span class="tgt-pt"><strong>GMO-E²DIT</strong>: Grounded Multi-Operation Editing for E-Commerce Images</span>
+            <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Jul 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
           </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2607.21694" target="_blank">
             <span class="tgt-pt"><strong>Oxygen-TryOn</strong>: Fashion-Native Foundation Model for Any-item Virtual Try-On</span>
