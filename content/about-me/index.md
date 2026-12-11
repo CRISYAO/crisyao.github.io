@@ -184,7 +184,7 @@ layout: profile
         <div class="contact-label">Email</div>
         <div class="contact-value">yaochaohao.1@jd.com</div>
       </a>
-      <a href="https://www.linkedin.com/in/%E8%B6%85%E8%B1%AA-%E5%A7%9A-33629610b/" class="contact-card clickable" target="_blank">
+      <a href="https://www.linkedin.com/in/chaohaoyao/" class="contact-card clickable" target="_blank">
         <div class="contact-label">LinkedIn</div>
         <div class="contact-value">超豪 姚</div>
       </a>
