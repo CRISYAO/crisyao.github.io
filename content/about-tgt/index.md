@@ -152,6 +152,16 @@ date: 2026-03-30
             <span class="tgt-pv">CVPR 2026<br><span style="opacity:.65">May 2026</span></span>
             <span class="tgt-pr rank-a">CCF-A</span>
           </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2603.05898" target="_blank">
+            <span class="tgt-pt"><strong>InnoAds-Composer</strong>: Efficient Condition Composition for E-Commerce Poster Generation</span>
+            <span class="tgt-pv">CVPR 2026<br><span style="opacity:.65">Mar 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2602.02033" target="_blank">
+            <span class="tgt-pt"><strong>OSMF</strong> — One Size, Many Fits: Aligning Diverse Group-Wise Click Preferences in Large-Scale Advertising Image Generation</span>
+            <span class="tgt-pv">CIKM 2026<br><span style="opacity:.65">Feb 2026</span></span>
+            <span class="tgt-pr rank-b">CCF-B</span>
+          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2512.22310" target="_blank">
             <span class="tgt-pt"><strong>MoFu</strong>: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation</span>
             <span class="tgt-pv">AAAI 2026<br><span style="opacity:.65">Dec 2025</span></span>
@@ -190,6 +200,11 @@ date: 2026-03-30
             <span class="tgt-pt"><strong>FlowTrain</strong>: Flow-Based Decoupled Training for Industrial-Grade Vision-Language Models</span>
             <span class="tgt-pv">EMNLP 2026 (Industry)<br><span style="opacity:.65">Jun 2026</span></span>
             <span class="tgt-pr rank-b">CCF-B</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2604.06956" target="_blank">
+            <span class="tgt-pt"><strong>NestPipe</strong>: Large-Scale Recommendation Training on 1,500+ Accelerators via Nested Pipelining</span>
+            <span class="tgt-pv">AAAI 2027<br><span style="opacity:.65">Apr 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
           </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2602.09578" target="_blank">
             <span class="tgt-pt"><strong>FlexMARL</strong>: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning</span>
@@ -253,6 +268,11 @@ date: 2026-03-30
             <span class="tgt-pt"><strong>HiMA-Ecom</strong>: A Long-Horizon Memory Benchmark for Hierarchical Multi-Agent E-commerce Assistants</span>
             <span class="tgt-pv">NeurIPS 2026 Workshop<br><span style="opacity:.65">Dec 2026</span></span>
             <span class="tgt-pr rank-n">Workshop</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2610.34949" target="_blank">
+            <span class="tgt-pt"><strong>Info-GRPO</strong> — Correlation-Aware Exploration for Long-Trace Reasoning</span>
+            <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Oct 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
           </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2605.13213" target="_blank">
             <span class="tgt-pt"><strong>HAM³</strong>: Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning</span>
