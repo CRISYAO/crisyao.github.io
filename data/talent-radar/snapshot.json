@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:35:29+00:00",
+ "generated_at": "2026-12-13T22:04:15+00:00",
  "people": [
   {
    "name": "Mengzhao Chen",
@@ -162,7 +162,7 @@
      "📝 Publications",
      "📖 Educations"
     ],
-    "intro": "Bingxiang He - Homepage Bingxiang He Tsinghua University PhD candidate@TsinghuaNLP Beijing, China Email 𝕏 Twitter DBLP Github Google Scholar 𝕏 👋 About Me Hi! I am a third-year PhD student at Tsinghua University , majoring in Computer Science and Technology. I am a member of THUNLP , advised by Prof. Zhiyuan Liu . I received my bachelor’s degree with honors from Tsinghua University in June 2024. My research interests lie in natural language processing, with a focus on alignment, reinforcement lea"
+    "intro": "Bingxiang He - Homepage Bingxiang He Tsinghua University PhD candidate@TsinghuaNLP Beijing, China Email 𝕏 Twitter DBLP Github Google Scholar Zhihu Xiaohongshu 𝕏 👋 About Me Hi! I am a third-year Ph.D. student at Tsinghua University , majoring in Computer Science and Technology. I am a member of THUNLP , advised by Prof. Zhiyuan Liu , and I am fortunate to work closely with Dr. Chaojun Xiao , Prof. Ning Ding and Dr. Ganqu Cui . I received my bachelor’s degree with honors from Tsinghua University i"
    }
   },
   {
@@ -824,7 +824,7 @@
     "h1": [
      "Junlin Han"
     ],
-    "intro": "Junlin Han Junlin Han Member of Technical Staff, AMI Labs Email: junlinhcv@gmail.com · junlin@amilabs.xyz · junlin.han@eng.ox.ac.uk GitHub CV Google Scholar Twitter/X Profile I am a Member of Technical Staff at AMI Labs , where I work on pre-training and the capabilities of world models. Previously, I spent three years at Meta working on both open-ended research and frontier model development, with Mike Lewis at FAIR and Filippos Kokkinos in GenAI. At FAIR, I studied multimodal pre-training ( Ph"
+    "intro": "Junlin Han Junlin Han Member of Technical Staff, AMI Labs Email: junlinhcv@gmail.com · junlin@amilabs.xyz · junlin.han@eng.ox.ac.uk GitHub CV Google Scholar Twitter/X Profile I am a Member of Technical Staff at AMI Labs , where I work on pre-training and the capabilities of world models. My long-term goal is to build natively multimodal intelligence for both the digital and physical worlds by jointly scaling across modalities. Previously, I spent three years at Meta working on both open-ended re"
    }
   },
   {
@@ -1472,11 +1472,11 @@
    "section": "🔬 AI for Science",
    "fields": {
     "title": "Hongteng Xu",
-    "meta": "",
+    "meta": "Hongteng Xu (许洪腾), Associate Professor at Renmin University of China. Research in optimal transport, generative models, and AI for mathematics and science.",
     "h1": [
-     "Hongteng Xu"
+     "Hongteng Xu 许洪腾"
     ],
-    "intro": "Hongteng Xu Hongteng Xu Associate Professor Gaoling School of Artificial Intelligence Renmin University of China Email: hongtengxu@ruc.edu.cn CV I am an Associate Professor at Gaoling School of Artificial Intelligence, Renmin University of China . From January 2018 to September 2020, I am a senior research scientist in Infinia ML, Inc . At the same time, I am a visiting researcher in Prof. Lawrence Carin 's research group, Duke University . From August 2017 to January 2018, I was a postdoctoral "
+    "intro": "Hongteng Xu Skip to content Hongteng Xu 许洪腾 Associate Professor Gaoling School of Artificial Intelligence Renmin University of China hongtengxu@ruc.edu.cn CV Google Scholar GitHub DBLP ↗ About me My research in artificial general intelligence focuses on how machines learn from structured data. I work on computational optimal transport , generative modeling, and the design of large language models. I’m especially interested in using these tools to solve AI4S problems like macromolecular modeling "
    }
   },
   {
