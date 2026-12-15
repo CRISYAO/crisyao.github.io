@@ -27,8 +27,9 @@ jobs:
         run: |
           curl -fsSL -o /tmp/dart-sass.tar.gz https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-x64.tar.gz
           tar -xzf /tmp/dart-sass.tar.gz -C /tmp
-          sudo install -m 755 /tmp/dart-sass/sass /usr/local/bin/sass
+          export PATH="/tmp/dart-sass:$PATH"
           sass --version
+          echo "/tmp/dart-sass" >> $GITHUB_PATH
       - name: Build
         run: hugo --minify
       - name: Upload artifact
