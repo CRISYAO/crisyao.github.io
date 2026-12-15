@@ -1,18 +1,25 @@
 {{- /* Task lists rendering */ -}}
 {{- /* If Hugo supports the list rendering hook, refactor this snippet. */ -}}
 
+{{- $content := . -}}
+{{- /* Cheap probe: skip all work when no task-list markers are present */ -}}
+{{- if not (findRE `type="checkbox"|<li>((\n<p>)*)\[` $content) -}}
+  {{- return $content -}}
+{{- end -}}
+
 {{- $iconMap := dict
   " " "fa-regular fa-square"
-  "x" "fa-solid fa-check-square"
+  "x" "fa-regular fa-check-square"
   "/" "fa-regular fa-square"
   "-" "fa-solid fa-square-xmark"
   "<" "fa-regular fa-calendar-plus"
   ">" "fa-regular fa-calendar-minus"
-  "!" "fa-solid fa-circle-exclamation"
+  "!" "fa-regular fa-star"
+  "!x" "fa-solid fa-star"
   "\\?" "fa-regular fa-circle-question"
 -}}
 {{- /* Custom Task lists */ -}}
-{{- $iconMap = site.Params.taskList | merge $iconMap -}}
+{{- $iconMap = site.Params.task_list | merge $iconMap -}}
 
 {{- /* Get the extended signs */ -}}
 {{- $extendedSigns := slice -}}
@@ -26,12 +33,12 @@
   - [ ] Unchecked
   - [x] Checked
 */ -}}
-{{- $icon := dict "Class" (add "checkbox-icon " (index $iconMap " ")) | partial "plugin/icon.html" -}}
+{{- $icon := dict "Class" (index $iconMap " ") | partial "plugin/icon.html" -}}
 {{- $label := T (printf "taskList.%v" " ") -}}
-{{- $content := replaceRE `<li>(\n<p>)*<input disabled="" type="checkbox"> (.+?)(</p>\n)*</li>` (printf `<li data-task=" " title=%q>$1%s$2$3</li>` $label $icon) . -}}
+{{- $content = replaceRE `(?s)<li>((\n<p>)*)<input disabled="" type="checkbox">\s?([\s\S]*?)(<ul|<ol|</li>)` (printf `<li data-task=" ">$1%s<span title=%q>$3</span>$4` $icon $label) $content -}}
 {{- $label := T (printf "taskList.%v" "x") -}}
-{{- $icon := dict "Class" (add "checkbox-icon " (index $iconMap "x")) | partial "plugin/icon.html" -}}
-{{- $content = replaceRE `<li>(\n<p>)*<input checked="" disabled="" type="checkbox"> (.+?)(</p>\n)*</li>` (printf `<li data-task="x" title=%q>$1%s$2$3</li>` $label $icon) $content -}}
+{{- $icon := dict "Class" (index $iconMap "x") | partial "plugin/icon.html" -}}
+{{- $content = replaceRE `(?s)<li>((\n<p>)*)<input checked="" disabled="" type="checkbox">\s?([\s\S]*?)(<ul|<ol|</li>)` (printf `<li data-task="x">$1%s<span title=%q>$3</span>$4` $icon $label) $content -}}
 
 {{- /*
   The extended syntax is compatible with Obsidian.
@@ -41,15 +48,16 @@
   - [<] Scheduled
   - [>] Rescheduled
   - [!] Important
+  - [!x] Important Checked
   - [?] Question
 */ -}}
 {{- range $extendedSigns -}}
   {{- $class := index $iconMap . | default "fa-solid fa-check-square" -}}
-  {{- $icon := dict "Class" (add "checkbox-icon " $class) | partial "plugin/icon.html" -}}
+  {{- $icon := dict "Class" $class | partial "plugin/icon.html" -}}
   {{- $sign := htmlEscape . -}}
   {{- $originSign := replace . "\\" "" -}}
   {{- $label := (T (printf "taskList.%v" $originSign)) | default (T (printf "taskList.%v" " ")) -}}
-  {{- $content = replaceRE (printf `<li>(\n<p>)*\[%s\] (.+?)(</p>\n)*</li>` $sign) (printf `<li data-task=%q title=%q>$1%s$2$3</li>` $originSign $label $icon) $content -}}
+  {{- $content = replaceRE (printf `(?s)<li>((\n<p>)*)\[%s\]\s?([\s\S]*?)(<ul|<ol|</li>)` $sign) (printf `<li data-task=%q>$1%s<span title=%q>$3</span>$4` $originSign $icon $label) $content -}}
 {{- end -}}
 
 {{- return $content -}}

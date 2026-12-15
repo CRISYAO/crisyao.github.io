@@ -1,20 +1,12 @@
-{{- $pages := .Site.RegularPages }}
+{{- /*
+  Global initialization partial.
 
-{{- /* Merge missing translations from other languages */ -}}
-{{- if .Site.Params.enableTranslationMerge -}}
-  {{- range .Site.Home.Translations -}}
-    {{- $pages = $pages | lang.Merge .Site.RegularPages -}}
-  {{- end -}}
-{{- end -}}
+  Copies site-level page collections and author indexes into `.Site.Store`.
+  The data itself is computed once per language by `init/site-data.html`.
+*/ -}}
 
-{{- /* Set pages of main sections */ -}}
-{{- $pages = where $pages "Section" "in" .Site.MainSections -}}
-{{- $pages = $pages | union (where .Site.RegularPages "Type" "in" .Site.MainSections) -}}
-{{- .Site.Store.Set "mainSectionPages" $pages -}}
-
-{{- /* Select the scope named `public_repo` to generate personal access token */ -}}
-{{- $header := dict "Authorization" "" -}}
-{{- with (getenv "HUGO_PARAMS_GHTOKEN") -}}
-  {{- $header = dict "Authorization" (printf "token %v" .)  -}}
-{{- end -}}
-{{- hugo.Store.Set "githubTokenHeader" $header -}}
+{{- $data := partialCached "init/site-data.html" . .Site.Language.Lang -}}
+{{- .Site.Store.Set "mainSectionPages" $data.mainSectionPages -}}
+{{- .Site.Store.Set "authorPageIndex" $data.authorPageIndex -}}
+{{- .Site.Store.Set "authorTermsIndex" $data.authorTermsIndex -}}
+{{- hugo.Store.Set "githubTokenHeader" $data.githubTokenHeader -}}

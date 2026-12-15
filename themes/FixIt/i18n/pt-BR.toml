@@ -2,21 +2,22 @@
 # Tradução para português do Brasil
 # https://gohugo.io/content-management/multilingual/#translation-of-strings
 
-# === init ===
+# === Init ===
 [init]
-configurationError = "Erro de configuração\nVocê ainda não configurou o parâmetro da versão do FixIt corretamente. Consulte https://fixit.lruihao.cn/documentation/basics/#theme-configuration"
+hugoVersionError = "A versão do Hugo é muito baixa.\n\nA versão atual do Hugo é {{ .Current }}, a versão mínima suportada pelo FixIt é {{ .Minimal }}.\n\nSe você está executando o Hugo em seu computador, consulte https://gohugo.io/getting-started/installing/#upgrade-hugo para obter um guia de atualização.\n\nSe você está implantando em uma plataforma de terceiros, configure a versão do Hugo adequadamente."
+configurationError = "Erro de configuração\nVocê ainda não configurou o parâmetro da versão do FixIt corretamente. Consulte https://fixit.lruihao.cn/docs/getting-started/configuration/params/"
 compatibilityError = "Erro de compatibilidade ({{ .From }} -> {{ .To }}):\nVocê tem uma atualização incompatível. Consulte https://github.com/hugo-fixit/FixIt/releases"
 devVersionWarn = "Você está usando a versão de desenvolvedor do FixIt. Por favor, use uma versão estável. \nConsulte https://github.com/hugo-fixit/FixIt/releases"
 devEnvWarn = "O ambiente atual é \"development\". O \"comment system\", \"PWA\", \"CDN\", \"fingerprint\" e \"analytics\" serão desativados."
 quicklyUpgrade = "Utilize o comando para atualizar rapidamente:"
-# === init ===
+# === Init ===
 
-# === baseof ===
+# === Base Layout ===
 [baseof]
 backToTop = "Voltar ao topo"
 viewComments = "Ver comentários"
 noscript = "Este site funciona melhor com o JavaScript ativado."
-# === baseof ===
+# === Base Layout ===
 
 # === Taxonomy ===
 [archives]
@@ -24,6 +25,12 @@ other = "Arquivos"
 
 [allSome]
 other = "{{ .Some }}"
+
+[author]
+other = "Autor"
+
+[authors]
+other = "Autores"
 
 [category]
 other = "Categoria"
@@ -51,6 +58,7 @@ other = "Posts"
 # === Section ===
 [section]
 recentlyUpdated = "Recentemente atualizado"
+subscribeRSS = "Inscrever-se no feed RSS"
 
 [section.totalWordCount]
 one = "Apenas uma palavra"
@@ -59,6 +67,43 @@ other = "Total de {{ .Count }} palavras"
 [section.archiveCounter]
 one = "Apenas um artigo"
 other = "{{ .Count }} artigos no total"
+
+# === Contribution ===
+[section.contributionYears]
+other = "Select year"
+
+[section.contributionTotal]
+one = "{{ .Count }} post in {{ .Year }}"
+other = "{{ .Count }} posts in {{ .Year }}"
+
+[section.contributionTooltipMeta]
+one = "{{ .Count }} post · {{ .Words }} words"
+other = "{{ .Count }} posts · {{ .Words }} words"
+
+[section.contributionTooltipNone]
+other = "No posts"
+
+[section.contributionLongestStreak]
+one = "Longest streak: {{ .Count }} day"
+other = "Longest streak: {{ .Count }} days"
+
+[section.contributionCurrentStreak]
+one = "Current streak: {{ .Count }} day"
+other = "Current streak: {{ .Count }} days"
+
+[section.contributionLess]
+other = "Less"
+
+[section.contributionMore]
+other = "More"
+# === Contribution ===
+
+[section.contributionMonths]
+other = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec"
+
+[section.contributionWeekdays]
+other = "Mon,Tue,Wed,Thu,Fri,Sat,Sun"
+
 # === Section ===
 
 # === Pagination ===
@@ -66,36 +111,42 @@ other = "{{ .Count }} artigos no total"
 more = "Mais"
 # === Pagination ===
 
-# === partials/header.html ===
+# === Header ===
 [header]
 selectLanguage = "Selecione o idioma"
-noMoretTranslations = "Não há mais traduções"
+noTranslations = "Sem traduções"
 switchTheme = "Trocar tema"
-# === partials/header.html ===
+submenu = "Mostrar ou ocultar o submenu de {{ .Name }}"
+mainMenu = "Menu principal"
+systemMenu = "Controles do site"
+# === Header ===
 
-# === partials/footer.html ===
+# === Footer ===
 [footer]
-poweredBySome = "Criado com {{ .Hugo }} | Tema - {{ .Theme }}"
+poweredBySome = "Criado com {{ .Hugo }} & {{ .Theme }}"
 siteUV = "Total de visitantes"
 sitePV = "Total de visitas"
-siteRunning = "Site no ar..."
-# === partials/footer.html ===
+# === Footer ===
 
-# === partials/comment.html ===
+# === Comment ===
 [comment]
-valineLang = "en" # Valine não suporta português
 valinePlaceholder = "O seu comentário..."
-facebookLanguageCode = "pt_BR"
-# === partials/comment.html ===
+# === Comment ===
 
-# === partials/assets.html ===
+# === Assets ===
 [assets]
+table = "Tabela"
 search = "Pesquisa"
 searchPlaceholder = "Pesquisar títulos ou conteúdos..."
 searchIn = "Pesquisar em {{ . }}"
+searchBy = "Pesquisar por"
 gotoResultsPage = "Ir para a página de resultados da pesquisa..."
 clear = "Limpar"
 cancel = "Cancelar"
+navigate = "Navegar"
+select = "Selecionar"
+close = "Fechar"
+refresh = "Atualizar"
 noResultsFound = "Nenhum resultado encontrado"
 copyToClipboard = "Copiar para a área de transferência"
 copyText = "Copiar"
@@ -103,20 +154,26 @@ copiedText = "Copiado"
 toggleLineNumbers = "Alternar números de linha"
 toggleLineWrap = "Alternar quebra de linha"
 toggleCodeEditable = "Alternar bloco de código editável"
+downloadCode = "Baixar código"
 expandCode = "Expandir ou recolher bloco de código"
+fullscreen = "Tela cheia"
+exitFullscreen = "Sair da tela cheia"
 cookieconsentMessage = "Este site usa Cookies para melhorar sua experiência."
 cookieconsentDismiss = "Aceitar"
 cookieconsentLink = "Saber mais"
-# === partials/assets.html ===
+toggleSortOrder = "Alternar ordem de classificação"
+# === Assets ===
 
-# === partials/plugin/share.html ===
+# === Share ===
 [shareOn]
 other = "Compartilhar em"
-# === partials/plugin/share.html ===
+# === Share ===
 
-# === posts/single.html ===
+# === Single Post ===
 [single]
 contents = "Conteúdos"
+navigation = "Navegação"
+disclaimer = "Aviso: "
 pin = "Fixar no topo"
 repost = "Repostar"
 publishedOnDate = "publicado em {{ .Date }}"
@@ -134,10 +191,18 @@ home = "Home"
 readMore = "Leia mais"
 expirationReminder = "Este artigo foi atualizado pela última vez em {{ .Date }}, o conteúdo pode estar desatualizado."
 encryptedAbstract = "Este artigo foi encriptado, então seu contéudo bruto é invisível!"
+print = "Imprimir"
 encryptedMessage = "Por favor, insira a senha"
 password = "Senha"
 enterBtn = "Entrar"
 encryptyAgain = "Encripte novamente"
+encryptionWarning = "Criptografia de conteúdo detectada, mas ainda estão em texto plano!"
+
+[single.disclaimerMessage]
+ai = "Este artigo foi gerado por IA. Por favor, verifique as informações de forma independente."
+repost = "Este artigo é um repost. Por favor, visite a fonte original para mais informações."
+original = "Este é o conteúdo original do autor."
+encryptionCommand = "Execute `npx @hugo-fixit/encrypt` após a compilação para realmente criptografá-los."
 relatedContent = "Conteúdo relacionado"
 
 [single.includedIn]
@@ -162,34 +227,51 @@ wechatpay = "Pague pelo WeChat"
 alipay = "Alipay"
 paypal = "PayPal"
 bitcoin = "Bitcoin"
-# === posts/single.html ===
 
-# === 404.html ===
+[single.follow]
+btn = "Seguir"
+title = "Siga-me no {{ .Platform }}!"
+# === Single Post ===
+
+# === Error Pages ===
 [pageNotFound]
 other = "Página não encontrada"
 
 [pageNotFoundText]
 other = "A página que você procura não existe. Desculpe."
-# === 404.html ===
+# === Error Pages ===
 
-# === offline ===
+# === Offline ===
 [offlineTitle]
 other = "Offline"
 
 [offlineText]
 other = "Você não está conectado à Internet, apenas as páginas em cache estarão disponíveis."
-# === offline ===
+# === Offline ===
 
-# === GitHub Alert ===
+# === Service Worker ===
+[serviceWorker]
+updateTitle = "Atualização disponível"
+updateText = "Uma nova versão deste site está disponível."
+# === Service Worker ===
+
+# === Link Redirection ===
+[linkRedirection]
+title = "Aviso de redirecionamento"
+message = "Você está prestes a sair de {{ .Title }}. Fique atento à segurança da sua conta e dos seus bens."
+confirm = "Continuar visitando"
+# === Link Redirection ===
+
+# === Alert ===
 [alert]
 note = "Nota"
 tip = "Sugestão"
 important = "Importante"
 warning = "Aviso"
 caution = "Cuidado"
-# === GitHub Alert ===
+# === Alert ===
 
-# === Task lists ===
+# === Task List ===
 [taskList]
 x = "Verificado"
 " " = "Não verificado"
@@ -198,10 +280,11 @@ x = "Verificado"
 "<" = "Agendado"
 ">" = "Reagendado"
 "!" = "Importante"
+"!x" = "Importante Verificado"
 "?" = "Dúvida"
-# === Task lists ===
+# === Task List ===
 
-# === shortcodes/admonition.html ===
+# === Admonition ===
 [admonition]
 note = "Nota"
 abstract = "Resumo"
@@ -216,12 +299,31 @@ danger = "Perigo"
 bug = "Bug"
 example = "Exemplo"
 quote = "Citação"
-# === shortcodes/admonition.html ===
+# === Admonition ===
 
-# === shortcodes/version.html ===
+# === Version ===
 [version]
 new = "NOVO"
 changed = "ALTERADO"
 deleted = "EXCLUÍDO"
 deprecated = "OBSOLETO"
-# === shortcodes/version.html ===
+# === Version ===
+
+# === Diagram ===
+[diagram]
+zoomIn = "Ampliar"
+zoomOut = "Reduzir"
+reset = "Redefinir"
+download = "Baixar SVG"
+# === Diagram ===
+
+# === Tabs ===
+[tabs]
+diagram = "Diagrama"
+code = "Código"
+# === Tabs ===
+
+# === Friends ===
+[friends]
+expired = "Expirado"
+# === Friends ===

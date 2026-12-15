@@ -1,12 +1,16 @@
-{{- $mapbox := (.Page.Params | merge .Site.Params.page).mapbox | default dict -}}
+{{- if eq hugo.Context.MarkupScope "home" -}}
+  {{- return -}}
+{{- end -}}
+
+{{- $mapbox := dict "Page" .Page "Key" "mapbox" | partial "function/param.html" | default dict -}}
 
 {{- $lng := cond .IsNamedParams (.Get "lng") (.Get 0) -}}
 {{- $lat := cond .IsNamedParams (.Get "lat") (.Get 1) -}}
 {{- $zoom := cond .IsNamedParams (.Get "zoom") (.Get 2) | default 10 -}}
 {{- $marked := cond .IsNamedParams (.Get "marked") (.Get 3) | ne false -}}
 {{- $markers := cond .IsNamedParams (.Get "markers") (.Get 6) | default "[]" -}}
-{{- $lightStyle := $mapbox.lightStyle -}}
-{{- $darkStyle := $mapbox.darkStyle -}}
+{{- $lightStyle := $mapbox.light_style -}}
+{{- $darkStyle := $mapbox.dark_style -}}
 {{- $navigation := $mapbox.navigation -}}
 {{- $geolocate := $mapbox.geolocate -}}
 {{- $scale := $mapbox.scale -}}
@@ -33,4 +37,5 @@
 
 {{- $attrs := printf `style="width: %v; height: %v;"` $width $height -}}
 <div class="mapbox" data-options="{{ $options | jsonify }}" {{ $attrs | safeHTMLAttr }}></div>
-{{- /* EOF */ -}}
+
+{{- .Page.Store.Set "hasMapbox" true -}}

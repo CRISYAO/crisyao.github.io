@@ -2,7 +2,8 @@
 
 - 线上站点：<https://crisyao.github.io/>
 - 源码仓库：<https://github.com/CRISYAO/crisyao.github.io>
-- 技术栈：Hugo 0.156.0 (extended) + FixIt 主题，推送到 `main` 后由 GitHub Actions 自动构建部署
+- 技术栈：Hugo 0.172.3 (extended) + FixIt 1.0.0-rc.5 主题，推送到 `main` 后由 GitHub Actions 自动构建部署
+- 2026-12-15 主题升级注意：FixIt 1.0 起配置键改为 `default_theme` / `avatar_url`；全局自定义样式走 `assets/scss/custom.scss`；`params.link.external_icon = false` 关闭外链图标；`params.search.enable = false` 关闭站内搜索；`params.author_archive = false` 关闭作者归档。
 
 ---
 
@@ -43,7 +44,8 @@
 | About Me 页面 | `content/about-me/index.md` |
 | Connections 页面 | `content/connections/index.md` |
 | 图片（如头像 `me.jpg`） | `static/` 目录，页面里写成 `/me.jpg` |
-| 自定义样式 | `static/css/custom.css` |
+| 全局自定义样式 | `assets/scss/custom.scss`（FixIt 1.0 起；旧 `assets/css/custom.css` 不再加载） |
+| Connections 页专用样式 | `static/css/custom.css` |
 | 页面里的小脚本 | `static/js/*.js` |
 | 主题外观（尽量别动） | `themes/FixIt/` |
 
@@ -54,7 +56,7 @@
 ## 2. 这台 Windows 电脑（已经配好）
 
 - 仓库位置：`E:\Github\crisyao.github.io`
-- 便携版 Hugo：`.tools\hugo.exe`（v0.156.0 extended，与 GitHub Actions 里用的是同一版本，避免"本地好看、线上变样"）
+- 便携版 Hugo：`.tools\hugo.exe`（v0.172.3 extended，与 GitHub Actions 里用的是同一版本，避免"本地好看、线上变样"）；如果用的是非 extended 版，需要额外装 Dart Sass
 - 已设置：`pull.rebase = true`（拉取时用变基，历史更干净）、`credential.helper = manager`（推送到 GitHub 时用浏览器登录一次即可）
 
 日常（两种用法都行）：
@@ -106,7 +108,7 @@ chmod +x dev.sh publish.sh
 Mac 上两个小提示：
 
 - 第一次敲 `git` 可能弹出"安装命令行开发者工具"，点安装、等几分钟即可。
-- 便携版 Hugo 只放在 Windows 那边（`.tools/hugo.exe`）；Mac 用 `brew install hugo` 装的就行，脚本会自动找到。
+- 便携版 Hugo 只放在 Windows 那边（`.tools/hugo.exe`）；Mac 用 `brew install hugo` + `brew install dart-sass`（0.172.3 的 brew 版不是 extended，主题 v1.0 用 SCSS），脚本会自动找到。
 
 ---
 

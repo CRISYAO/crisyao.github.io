@@ -1,14 +1,11 @@
 baseURL = "https://crisyao.github.io/"
-languageCode = "en"
+locale = "en"
 title = "姚超豪 | JD TGT"
 theme = "FixIt"
 
 [params]
-  defaultTheme = "light"
-
-  # 自定义 CSS
-  [params.cdn]
-    customCSS = ["/css/custom.css"]
+  default_theme = "light"
+  author_archive = false
 
   # 自定义 JS 通过页面内 <script> 加载（connections.js）
 
@@ -24,7 +21,8 @@ theme = "FixIt"
 
     [params.home.profile]
       enable = true
-      avatarURL = "/me.jpg"
+      avatar_url = "/me.jpg"
+      contribution = false
       title = "Chaohao (Cris) Yao / 姚超豪"
       subtitle = "京东零售TGT招聘负责人"
       type = "full"
@@ -33,7 +31,7 @@ theme = "FixIt"
   # 2. 作者全局信息（用于页脚和文章署名）
   [params.author]
     name = "Chaohao (Cris) Yao"
-    avatarURL = "/me.jpg"
+    avatar_url = "/me.jpg"
 
   # 3. 社交链接
   [params.social]
@@ -88,3 +86,9 @@ theme = "FixIt"
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true  # 允许在 Markdown 中使用原生 HTML
+
+[params.search]
+  enable = false
+
+[params.link]
+  external_icon = false

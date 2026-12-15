@@ -1,9 +1,5 @@
 {{- /* Taxonomies Page */ -}}
-{{- $iconMap := dict
-  "category" "fa-regular fa-folder"
-  "collection" "fa-solid fa-layer-group"
--}}
-{{- $icon := index $iconMap .Data.Singular | default $iconMap.category -}}
+{{- $icon := .Params.cardIcon | default (dict "Taxonomy" .Data.Singular "Slot" "card" | partial "function/get-taxonomy-icon.html") -}}
 
 <div class="taxonomy-cards {{ .Data.Plural }}">
   {{- range .Data.Terms.ByCount -}}
@@ -14,8 +10,9 @@
       <div class="card-item-wrapper">
         <h2 class="card-item-title">
           <a href='{{ partial "function/escapeurl.html" .RelPermalink }}'>
-            {{- dict "Class" (add $icon " me-1") | partial "plugin/icon.html" -}}
-            {{- .Page.Title }} <sup>{{ len $pages }}</sup>
+            {{- dict "Class" $icon | partial "plugin/icon.html" -}}
+            <sup class="me-1">{{ len $pages }}</sup>
+            {{- .Page.Title -}}
           </a>
         </h2>
         {{- range first 5 $pages -}}
@@ -23,16 +20,16 @@
             <a href="{{ .RelPermalink }}" class="archive-item-link">
               {{- $repost := .Params.repost | default dict -}}
               {{- if eq $repost.enable true -}}
-                {{- dict "Class" "fa-solid fa-share text-success me-1" | partial "plugin/icon.html" -}}
+                {{- dict "Class" "fa-solid fa-retweet text-success me-1" | partial "plugin/icon.html" -}}
               {{- end -}}
-              {{- cond (.Param "capitalizeTitles") (title .LinkTitle) .LinkTitle -}}
+              {{- cond (.Param "capitalize_titles") (title .LinkTitle) .LinkTitle -}}
             </a>
           </article>
         {{- end -}}
         {{- if gt (len $pages) 5 -}}
-          <span class="more-post">
+          <div class="more-post">
             <a href='{{ partial "function/escapeurl.html" .RelPermalink }}' class="more-single-link">{{ T "pagination.more" }} >></a>
-          </span>
+          </div>
         {{- end -}}
       </div>
     </div>

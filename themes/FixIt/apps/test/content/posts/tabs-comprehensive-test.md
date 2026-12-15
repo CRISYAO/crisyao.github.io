@@ -2,7 +2,6 @@
 title: Tabs Comprehensive Test Cases
 date: 2025-09-09T10:00:00+08:00
 collections:
-
 - Tests
 categories:
 - Shortcodes
@@ -14,7 +13,18 @@ tags:
 Testing various configurations and nested scenarios for the Tabs shortcode.
 
 {{< tabs >}}
-{{% tab title="Test Cases" %}}See Types section for various test cases.{{% /tab %}}
+{{% tab title="Test Cases" %}}
+See Types section for various test cases.
+
+```go-template {name="Shortcode"}
+{{</* tabs */>}}
+{{%/* tab title="Test Cases" */%}}
+{{%/* tab title="Test Cases" */%}}See Types section for various test cases.{{%/* /tab */%}}
+{{%/* tab title="Nested Tabs" */%}}See Nested Tabs section for examples.{{%/* /tab */%}}
+{{</* /tabs */>}}
+```
+
+{{% /tab %}}
 {{% tab title="Nested Tabs" %}}See Nested Tabs section for examples.{{% /tab %}}
 {{< /tabs >}}
 
@@ -24,7 +34,7 @@ Testing various configurations and nested scenarios for the Tabs shortcode.
 
 ### Underline (Default)
 
-<!-- placement: top, bottom, left, right -->
+<!-- placement: top, bottom, start, end -->
 
 {{< tabs placement="top" >}}
 {{% tab title="Tab 1" %}}Content for underline style tab 1{{% /tab %}}
@@ -34,7 +44,7 @@ Testing various configurations and nested scenarios for the Tabs shortcode.
 
 ### Pill
 
-<!-- placement: top, bottom, left, right -->
+<!-- placement: top, bottom, start, end -->
 
 {{< tabs type="pill" placement="top" >}}
 {{% tab title="Tab 1" %}}Content for pill style tab 1{{% /tab %}}
@@ -44,7 +54,7 @@ Testing various configurations and nested scenarios for the Tabs shortcode.
 
 ### Card
 
-<!-- placement: top, bottom, left, right -->
+<!-- placement: top, bottom, start, end -->
 
 {{< tabs type="card" placement="top" >}}
 {{% tab title="Tab 1" %}}Content for card style tab 1{{% /tab %}}
@@ -116,7 +126,7 @@ Nested tab C with a table:
 {{% tab title="Outer Tab 3" %}}
 This tab contains vertical nested tabs:
 
-{{< tabs type="card" vertical=true >}}
+{{< tabs type="card" placement="end" >}}
 
 {{% tab title="Vertical A" %}}
 Content for vertical nested tab A.
@@ -215,5 +225,18 @@ name = "README.md"
 type = "file"
 ```
 
+{{% /tab %}}
+{{< /tabs >}}
+
+### MathJax inside tabs
+
+{{< tabs >}}
+{{% tab title="Inline" %}}
+$c = \pm\sqrt{a^2 + b^2}$ and \(f(x)=\int_{-\infty}^{\infty} \hat{f}(\xi) e^{2 \pi i \xi x} d \xi\)
+{{% /tab %}}
+{{% tab title="Block" %}}
+$$ x = {-b \pm \sqrt{b^2-4ac} \over 2a} $$
+
+\[ f(a) = \frac{1}{2\pi i} \oint\frac{f(z)}{z-a}dz \]
 {{% /tab %}}
 {{< /tabs >}}

@@ -1,33 +1,66 @@
-{{- if strings.HasPrefix .Source "<script" -}}
+{{- /*
+  Script tag renderer.
+  - Accepts direct script HTML, a pre-built resource, or builds from source path.
+  - Supports template execution, minify/build/fingerprint pipeline, and extra attrs.
+  @param {String} [.Source] - Script source URL/path; if starts with "<script" it's treated as raw HTML
+  @param {resource.Resource} [.Resource] - Pre-built resource (skips build pipeline)
+  @param {String} [.Content] - Inline content to write as generated resource
+  @param {String} [.Path] - Target path for resource created from Content
+  @param {Object} [.Template] - Target path for resource created from template execution
+  @param {Object} [.Context] - Template context for ExecuteAsTemplate
+  @param {Boolean} [.Minify] - Whether to minify resource
+  @param {Object} [.Build] - js.Build options (Build.minify is normalized to .Minify for path semantics)
+  @param {String} [.Fingerprint] - Fingerprint algorithm
+  @param {Boolean} [.Async] - Whether to add async attribute
+  @param {Boolean} [.Defer] - Whether to add defer attribute
+  @param {Boolean} [.Crossorigin] - Whether to add crossorigin=anonymous
+  @param {String} [.Integrity] - SRI hash value
+  @param {String} [.Attr] - Additional attributes
+*/ -}}
+
+{{- if strings.HasPrefix (.Source | default "") "<script" -}}
   {{- safeHTML .Source -}}
 {{- else -}}
-  {{- /* Script source */ -}}
-  {{- $src := .Source -}}
+  {{- $src := "" -}}
   {{- $integrity := .Integrity -}}
-  {{- if $src | and (not (urls.Parse $src).Host) -}}
-    {{- $resource := resources.Get $src -}}
-    {{- with .Template -}}
-      {{- $resource = $resource | resources.ExecuteAsTemplate . $.Context -}}
-    {{- end -}}
-    {{- if .Minify -}}
-      {{- $resource = $resource | minify -}}
-    {{- end -}}
-    {{- with .Build -}}
-      {{- $resource = $resource | js.Build . -}}
-    {{- end -}}
-    {{- with .Fingerprint -}}
-      {{- $resource = $resource | fingerprint . -}}
-      {{- $integrity = $resource.Data.Integrity -}}
-    {{- end -}}
-    {{- with $resource.RelPermalink -}}
-      {{- $src = . -}}
+
+  {{- /* Resource (pre-built) */ -}}
+  {{- with .Resource -}}
+    {{- $src = .RelPermalink -}}
+    {{- with .Data.Integrity -}}
+      {{- $integrity = . -}}
     {{- end -}}
   {{- end -}}
 
-  {{- /* Script form string */ -}}
-  {{- if .Content | and .Path -}}
-    {{- $src = (resources.FromString .Path .Content).RelPermalink -}}
+  {{- /* Source build */ -}}
+  {{- if .Source | and (not .Resource) | and (not (urls.Parse .Source).Host) -}}
+    {{- $resource := resources.Get .Source -}}
+    {{- if $resource -}}
+      {{- with .Template -}}
+        {{- $resource = resources.ExecuteAsTemplate . $.Context $resource -}}
+      {{- end -}}
+      {{- $resource = dict "Resource" $resource "Build" .Build "Minify" .Minify "Fingerprint" .Fingerprint | partial "function/js-build.html" -}}
+      {{- with .Fingerprint -}}
+        {{- $integrity = $resource.Data.Integrity -}}
+      {{- end -}}
+      {{- with $resource.RelPermalink -}}
+        {{- $src = . -}}
+      {{- end -}}
+    {{- end -}}
   {{- end -}}
+
+  {{- /* Script from string */ -}}
+  {{- if .Content | and .Path -}}
+    {{- $contentResource := resources.FromString .Path .Content -}}
+    {{- $contentResource = dict "Resource" $contentResource "Build" .Build "Minify" .Minify "Fingerprint" .Fingerprint | partial "function/js-build.html" -}}
+    {{- with .Fingerprint -}}
+      {{- $integrity = $contentResource.Data.Integrity -}}
+    {{- end -}}
+    {{- $src = $contentResource.RelPermalink -}}
+  {{- end -}}
+
+  {{- /* Fallback to source */ -}}
+  {{- $src = $src | default .Source -}}
 
   {{- /* Script attributes */ -}}
   {{- if $src -}}
