@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:28:10+00:00",
+ "generated_at": "2026-12-17T13:38:01+00:00",
  "people": [
   {
    "name": "Mengzhao Chen",
@@ -474,11 +474,11 @@
    "section": "🤖 LLM & Agent",
    "fields": {
     "title": "Shangqing Tu",
-    "meta": "hello",
+    "meta": "Shangqing Tu (涂尚卿), PhD student at Tsinghua University. LLM post-training and work agents.",
     "h1": [
-     "Shangqing Tu"
+     "Shangqing Tu 涂尚卿"
     ],
-    "intro": "Shangqing Tu Travel at Edingburgh During ACM MM 2025 Photo by Yucheng Wang I’m a fourth year PhD student at Tsinghua University majoring in computer science. I’m a member of the THU-KEG laboratory under the supervise of Prof. Juanzi Li . Generally, I’m interested in the research of large language models (LLMs). My goal is to build trustworthy AI systems. Now I’m working on several research topics, including: Trustworthy evaluation for LLM: Shortcut Neuron@ACL25 , Knowledge-to-Jailbreak@KDD25 Cog"
+    "intro": "Shangqing Tu Edinburgh, ACM MM 2025 Photo by Yucheng Wang I’m a PhD student in the Department of Computer Science and Technology at Tsinghua University. I work in the Knowledge Engineering Group with Prof. Juanzi Li . My research focuses on LLM post-training and work agents that help people create and revise their work. I lead model development for CogEvol and co-founded OpenMAIC , where teachers use these models to create and edit interactive lessons. During a two-year internship on the post-tr"
    }
   },
   {
