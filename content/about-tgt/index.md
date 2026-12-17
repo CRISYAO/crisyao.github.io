@@ -316,18 +316,23 @@ date: 2026-03-30
           <div class="tgt-od">电商场景的多模态生成与理解，覆盖虚拟试衣、分层图像编辑、多模态评测与多教师蒸馏后训练。</div>
         </div>
         <div class="tgt-papers">
+          <a class="tgt-p" href="https://arxiv.org/abs/2612.23617" target="_blank">
+            <span class="tgt-pt"><strong>Dual Teacher OPC</strong> — Dual Teacher On-Policy Correction for Multi-Image Fine-Tuning</span>
+            <span class="tgt-pv">arXiv 2612.23617<br><span style="opacity:.65">Dec 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2612.16321" target="_blank">
             <span class="tgt-pt"><strong>JoyAI-Retail-VL</strong>: E-Commerce Native Multimodal Foundation Models</span>
             <span class="tgt-pv">arXiv 2612.16321<br><span style="opacity:.65">Dec 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2610.24738" target="_blank">
+          <details class="tgt-fold">
+            <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2610.24738" target="_blank">
             <span class="tgt-pt"><strong>LayerEditor</strong>: Editing Images into Reusable Layers via Compositional Edit-Prior Distillation</span>
             <span class="tgt-pv">arXiv 2610.24738<br><span style="opacity:.65">Oct 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <details class="tgt-fold">
-            <summary>More papers</summary>
             <a class="tgt-p" href="https://arxiv.org/abs/2610.13521" target="_blank">
             <span class="tgt-pt"><strong>Road MOPD</strong> — Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation</span>
             <span class="tgt-pv">arXiv 2610.13521<br><span style="opacity:.65">Oct 2026</span></span>
