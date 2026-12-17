@@ -247,17 +247,17 @@ date: 2026-03-30
             <span class="tgt-pv">arXiv 2611.14009<br><span style="opacity:.65">Nov 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2609.34422" target="_blank">
+            <span class="tgt-pt"><strong>CAMG-RL</strong> — Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning</span>
+            <span class="tgt-pv">ICLR 2027<br><span style="opacity:.65">Sep 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
+          </a>
           <details class="tgt-fold">
             <summary>More papers</summary>
             <a class="tgt-p" href="https://arxiv.org/abs/2609.38974" target="_blank">
             <span class="tgt-pt"><strong>RealWorldShop</strong>: Benchmarking and Improving Conversational Shopping Agents in Real-World E-commerce</span>
             <span class="tgt-pv">EMNLP 2026 Findings<br><span style="opacity:.65">Sep 2026</span></span>
             <span class="tgt-pr rank-b">CCF-B</span>
-          </a>
-            <a class="tgt-p" href="https://arxiv.org/abs/2609.34422" target="_blank">
-            <span class="tgt-pt"><strong>CAMG-RL</strong> — Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning</span>
-            <span class="tgt-pv">arXiv 2609.34422<br><span style="opacity:.65">Sep 2026</span></span>
-            <span class="tgt-pr rank-n">预印本</span>
           </a>
             <a class="tgt-p" href="https://arxiv.org/abs/2608.09282" target="_blank">
             <span class="tgt-pt"><strong>ComboShoppingBench</strong>: Evaluating LLM Agents for Budget-Constrained Basket Shopping with Coupons</span>
@@ -326,18 +326,18 @@ date: 2026-03-30
             <span class="tgt-pv">arXiv 2612.16321<br><span style="opacity:.65">Dec 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2610.24738" target="_blank">
+            <span class="tgt-pt"><strong>LayerEditor</strong>: Editing Images into Reusable Layers via Compositional Edit-Prior Distillation</span>
+            <span class="tgt-pv">ICLR 2027<br><span style="opacity:.65">Oct 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2610.13521" target="_blank">
+            <span class="tgt-pt"><strong>Road MOPD</strong> — Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation</span>
+            <span class="tgt-pv">ICLR 2027<br><span style="opacity:.65">Oct 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
+          </a>
           <details class="tgt-fold">
             <summary>More papers</summary>
-            <a class="tgt-p" href="https://arxiv.org/abs/2610.24738" target="_blank">
-            <span class="tgt-pt"><strong>LayerEditor</strong>: Editing Images into Reusable Layers via Compositional Edit-Prior Distillation</span>
-            <span class="tgt-pv">arXiv 2610.24738<br><span style="opacity:.65">Oct 2026</span></span>
-            <span class="tgt-pr rank-n">预印本</span>
-          </a>
-            <a class="tgt-p" href="https://arxiv.org/abs/2610.13521" target="_blank">
-            <span class="tgt-pt"><strong>Road MOPD</strong> — Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation</span>
-            <span class="tgt-pv">arXiv 2610.13521<br><span style="opacity:.65">Oct 2026</span></span>
-            <span class="tgt-pr rank-n">预印本</span>
-          </a>
             <a class="tgt-p" href="https://arxiv.org/abs/2607.00920" target="_blank">
             <span class="tgt-pt"><strong>GMO-E²DIT</strong>: Grounded Multi-Operation Editing for E-Commerce Images</span>
             <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Jul 2026</span></span>
@@ -370,8 +370,8 @@ date: 2026-03-30
           </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2611.27329" target="_blank">
             <span class="tgt-pt"><strong>H-MSAE</strong>: Hierarchical Sparse Concept Coverage for Efficient and Diverse Instruction Data Selection</span>
-            <span class="tgt-pv">arXiv 2611.27329<br><span style="opacity:.65">Nov 2026</span></span>
-            <span class="tgt-pr rank-n">预印本</span>
+            <span class="tgt-pv">ICLR 2027<br><span style="opacity:.65">Nov 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
           </a>
         </div>
       </div>
