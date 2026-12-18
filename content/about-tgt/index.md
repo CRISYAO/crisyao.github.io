@@ -360,9 +360,14 @@ date: 2026-03-30
       <div class="tgt-team">
         <div class="tgt-team-l">
           <div class="tgt-on">Oxygen LLM</div>
-          <div class="tgt-od">零售基模团队：电商大模型的 mid-train 与后训练，覆盖指令数据筛选与电商写作能力的评测。</div>
+          <div class="tgt-od">零售基模团队：电商大模型的 mid-train 与后训练，覆盖指令数据筛选、电商写作能力的评测与 Agent 安全。</div>
         </div>
         <div class="tgt-papers">
+          <a class="tgt-p" href="https://openreview.net/forum?id=5EqmkQN9bK" target="_blank">
+            <span class="tgt-pt"><strong>Concord</strong>: Co-Evolving Executors and Guards for Agentic Safety Rapport</span>
+            <span class="tgt-pv">ICLR 2027<br><span style="opacity:.65">Dec 2026</span></span>
+            <span class="tgt-pr rank-a">CCF-A</span>
+          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2611.27349" target="_blank">
             <span class="tgt-pt"><strong>EcomWriteBench</strong>: A Real-World Benchmark for E-commerce Writing Tasks</span>
             <span class="tgt-pv">arXiv 2611.27349<br><span style="opacity:.65">Nov 2026</span></span>
