@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:38:01+00:00",
+ "generated_at": "2026-12-18T13:10:28+00:00",
  "people": [
   {
    "name": "Mengzhao Chen",
@@ -457,7 +457,7 @@
     "h1": [
      "Yueqi Song"
     ],
-    "intro": "Yueqi Song I am a second year PhD student at Carnegie Mellon University, where I am doing research in Natural Language Processing. I am very grateful to be advised by Professor Graham Neubig . Previously, I worked closely with Xiang Yue . I also pursued a BS/MS at CMU, with a dual degree in Computer Science and Statistics and Machine Learning. I work on agents, especially AI4Science, generalist agentic evaluation and training, and LLM for robotics. I am currently funded by the Meta AIM Fellowshi"
+    "intro": "Yueqi Song I am a second-year PhD student at the Language Technologies Institute at Carnegie Mellon University, advised by Professor Graham Neubig . I am also a part-time visiting researcher at Meta through the AI Mentorship (AIM) program. I work on agents, especially AI4Science, generalist agentic evaluation and training, and LLM for robotics. I am also open to exploring interesting new directions. During my BS/MS at CMU, I studied computer science, statistics, and machine learning. I worked cl"
    }
   },
   {
@@ -694,14 +694,7 @@
    "url": "https://zrrskywalker.github.io/",
    "desc": "Researcher at Seed",
    "section": "🤖 LLM & Agent",
-   "fields": {
-    "title": "Renrui Zhang's Homepage",
-    "meta": "Renrui Zhang",
-    "h1": [
-     "Renrui Zhang"
-    ],
-    "intro": "Renrui Zhang's Homepage Renrui Zhang Research Scientist Seed, ByteDance , San Jose, USA Ph.D. MMLab , CUHK, Hong Kong, China Email: 1700012927zrr@gmail.com [ Google Scholar ] [ GitHub ] Education [2017-2021] 🎉 I received my B.E. from Peking University , awarded Outstanding Graduate (Top 5%). [2020-2021] I worked as a visiting student in University of Pennsylvania, supervised by Prof. Jianbo Shi . [2022-2025] 🎓 I obtained my Ph.D. in MMLab, CUHK, supervised by Prof. Hongsheng Li and Prof. Xiaogan"
-   }
+   "fields": null
   },
   {
    "name": "Xuanming Zhang",
@@ -750,14 +743,14 @@
    "section": "🤖 LLM & Agent",
    "fields": {
     "title": "Yudong Zhang - Homepage",
-    "meta": "Pre-training Algorithm Researcher at Ant Group Ling Team",
+    "meta": "LLM Pretraining Researcher at Ant Group",
     "h1": [
      "About Me",
-     "📖 Education",
-     "🔥 News",
-     "💻 Work Experience"
+     "News",
+     "Publications",
+     "Work Experience"
     ],
-    "intro": "Yudong Zhang - Homepage Yudong Zhang 张宇东 Pre-training Algorithm Researcher at Ant Group Ling Team Beijing, China Pre-training Algorithm Researcher at Ant Group Ling Team Beijing, China Email LinkedIn DBLP GitHub Google Scholar ORCID About Me I am Yudong Zhang (张宇东), a researcher on large language model pre-training at Ant Group’s Ling Team. I earned my Ph.D. degree from the Department of Electronic Engineering , Tsinghua University in 2026 under the supervision of Professor Yu Wang (汪玉) , affili"
+    "intro": "Yudong Zhang - Homepage Yudong Zhang 张宇东 LLM Pretraining Researcher at Ant Group Beijing, China LLM Pretraining Researcher at Ant Group Beijing, China Email LinkedIn DBLP GitHub Google Scholar ORCID About Me I’m Yudong Zhang (张宇东). I work on large language model pretraining with the Ling Team at Ant Group. I also study how to make vision-language models safer and more efficient. I earned my Ph.D. (2026) and B.Eng. (2020) from Tsinghua University’s Department of Electronic Engineering . Prof. Yu "
    }
   },
   {
@@ -1621,6 +1614,20 @@
      "🏆 Awards"
     ],
     "intro": "Chao Yu (于超) - Homepage Chao Yu Assistant Professor at SIGS of Tsinghua University, interested in MARL, and Embodied AI. Beijing/Shenzhen, China Email X (Twitter) Github Google Scholar I am Chao Yu（于超） , a tenure-track Assistant Professor at Tsinghua Shenzhen International Graduate School (SIGS) , where I work in the Embodied Decision Intelligence Lab (EDI Lab) . EDI Lab is part of the NICS-EFC group in Tsinghua University’s Department of Electronic Engineering . I received my Ph.D. from the sam"
+   }
+  },
+  {
+   "name": "Bozhou Zhang",
+   "url": "https://zbozhou.github.io/",
+   "desc": "Ph.D. student at Fudan",
+   "section": "🤖 Embodied AI",
+   "fields": {
+    "title": "Bozhou Zhang | Fudan University",
+    "meta": "Bozhou Zhang is a Ph.D. candidate at Fudan University working on agentic robotics, humanoid robots, and embodied AI.",
+    "h1": [
+     "Bozhou Zhang"
+    ],
+    "intro": "Bozhou Zhang | Fudan University About Me I am a Ph.D. candidate at Fudan University under the supervision of Prof. Li Zhang . I received my bachelor’s degree from Beihang University . Research Interests My current research focuses on robot foundation models , agentic robotics , and humanoid robots . More broadly, I am interested in robotics, embodied AI, and autonomous driving. I welcome discussions on these topics . Papers Robotics Autonomous Driving (*Equal contribution) Robotics Published Pap"
    }
   },
   {
