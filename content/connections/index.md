@@ -148,6 +148,7 @@ layout: page
 - [Chuan Wen](https://alvinwen428.github.io/) - Assistant Professor at SJTU
 - [Jiazhi Yang](https://jiazyang.github.io/) - Ph.D. student at CUHK
 - [Chao Yu](https://zoeyuchao.github.io/) - Assistant Professor at THU (also Chief Scientist at Striding AI)
+- [Bozhou Zhang](https://zbozhou.github.io/) - Ph.D. student at Fudan
 - [Wanpeng Zhang](https://wanpeng.me/) - Partner and Head of Post-Training at BeingBeyond
 
 ## 🧩 AI Chips
@@ -162,5 +163,5 @@ layout: page
 
 *Listed in alphabetical order by family name.*
 
- *Last updated: December 9, 2026*
+ *Last updated: December 18, 2026*
 
