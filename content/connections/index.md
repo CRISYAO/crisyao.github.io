@@ -101,6 +101,7 @@ layout: page
 - [Chongjie Ye](https://hugoycj.github.io/) - Researcher at World Labs
 - [Ran Yi](https://yiranran.github.io/) - Associate Professor at SJTU
 - [Tan Yue](https://tanyuepage.github.io/) - Associate Researcher at PKU
+- [Hangwei Zhang](https://fogradio.github.io/) - Ph.D. student at NTU
 - [Jiasheng Zhang](https://www.linkedin.com/in/jiasheng-alex-zhang-821840212/) - Founder and CEO at Philo AI
 - [Jinlu Zhang](https://jinluzhang.site/) - Ph.D. student at PKU
 - [Yifan Zhang](https://yfzhang114.github.io/) - Ph.D. student at CASIA
