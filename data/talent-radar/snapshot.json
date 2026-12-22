@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:44:41+00:00",
+ "generated_at": "2026-12-22T14:28:27+00:00",
  "people": [
   {
    "name": "Mengzhao Chen",
@@ -70,17 +70,7 @@
    "url": "https://dongguanting.github.io/",
    "desc": "Ph.D. student at RUC",
    "section": "🤖 LLM & Agent",
-   "fields": {
-    "title": "Guanting Dong - Homepage",
-    "meta": "",
-    "h1": [
-     "About Me",
-     "🔥 News",
-     "📖 Education",
-     "💻 Research Experience"
-    ],
-    "intro": "Guanting Dong - Homepage Guanting Dong (董冠霆) 3rd-year Ph.D. Student @ GSAI, RUC Email X GitHub Google Scholar DBLP ORCID Xiaohongshu WeChat Agentic RL; Deep Search Agent; LLM Alignment Beijing, China Renmin University of China Email X LinkedIn DBLP Github Xiaohongshu WeChat Google Scholar ORCID Copy WeChat ID About Me I am currently a 3rd-year Ph.D. student at the Gaoling School of Artificial Intelligence , Renmin University of China , fortunate to be co-advised by Prof. Zhicheng Dou and Prof. J"
-   }
+   "fields": null
   },
   {
    "name": "Yiming Dong",
@@ -275,17 +265,7 @@
    "url": "https://xiaoxi-li1.github.io/",
    "desc": "Ph.D. student at RUC",
    "section": "🤖 LLM & Agent",
-   "fields": {
-    "title": "Xiaoxi Li (李晓熙) | Homepage | AI Agents Researcher",
-    "meta": "Xiaoxi Li (李晓熙), a PhD student at Renmin University of China and AI agents researcher working on real-world agents, retrieval-augmented LLMs, and reward modeling.",
-    "h1": [
-     "About me",
-     "News",
-     "Research Experiences",
-     "Educations"
-    ],
-    "intro": "Xiaoxi Li (李晓熙) | Homepage | AI Agents Researcher Xiaoxi Li (李晓熙) PhD @ RUC Beijing, China Email Twitter Xiaohongshu WeChat DBLP Github Google Scholar ORCID About me 中文版 I am Xiaoxi Li, a 4th-year PhD student at the Gaoling School of Artificial Intelligence , Renmin University of China , mentored by Prof. Zhicheng Dou . I earned my bachelor’s degree (2019-2023) at Nankai University . I’m currently a research intern at ByteDance Seed , focusing on RL scaling for general agents , particularly co-w"
-   }
+   "fields": null
   },
   {
    "name": "Weiwen Liu",
@@ -297,6 +277,7 @@
     "meta": "",
     "h1": [
      "Biography",
+     "Research Tools",
      "Recent Invited Talks",
      "Recent News"
     ],
@@ -390,14 +371,7 @@
    "url": "https://kyriemao.github.io/",
    "desc": "Researcher at JD Retail",
    "section": "🤖 LLM & Agent",
-   "fields": {
-    "title": "Kelong Mao (毛科龙)",
-    "meta": "Kelong Mao — Senior Research Engineer at JD.com, leading LLM post-training for JD",
-    "h1": [
-     "Kelong Mao 毛科龙"
-    ],
-    "intro": "Kelong Mao (毛科龙) About I'm a senior research engineer at JD.com, having joined through JD's TGT program. I lead the post-training team in the Consumer AI Technology Department, where we build JD Retail's consumer-facing AI agent. Previously, I received my Ph.D. from the Gaoling School of Artificial Intelligence , Renmin University of China, in 2025, where I was fortunate to be advised by Prof. Zhicheng Dou . I received my M.Eng. and B.Eng. degrees in Computer Science from Tsinghua University (20"
-   }
+   "fields": null
   },
   {
    "name": "Zihan Qiu",
@@ -1154,6 +1128,20 @@
      "💬 Academic Service"
     ],
     "intro": "Tan Yue - Homepage Tan Yue Associate Researcher @ PKU Homepage Beijing, China Email DBLP Google Scholar ORCID I am a associate researcher with the Wangxuan Institute of Computer Technology, Peking University, and work with Prof. Dongyan Zhao . I received my PhD through the joint program between the Nanyang Technological University and Beijing University of Posts and Telecommunications, advised by Prof. Zonghai Hu and Prof. Erik Cambria . My research interests include large language model , multi"
+   }
+  },
+  {
+   "name": "Hangwei Zhang",
+   "url": "https://fogradio.github.io/",
+   "desc": "Ph.D. student at NTU",
+   "section": "🎨 Multi-modal AI",
+   "fields": {
+    "title": " Hangwei Zhang ",
+    "meta": "Hangwei Zhang — PhD student at Nanyang Technological University, researching generative models and the connections between AI and the physical world.",
+    "h1": [
+     "Hangwei Zhang 张航玮"
+    ],
+    "intro": "Hangwei Zhang Skip to content I’m a first-year PhD student at the College of Computing and Data Science, Nanyang Technological University , supported by the AISG PhD Fellowship . I am supervised by Prof. Chuanxia Zheng at Physical Vision Group . I received my Bachelor of Engineering degree in Jun. 2026 from the School of Automation Science and Electrical Engineering at Beihang University (BUAA). Before major transfer, from Sep. 2022 to Feb. 2024, I was an undergraduate student in the School of P"
    }
   },
   {
