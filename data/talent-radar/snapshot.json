@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:28:27+00:00",
+ "generated_at": "2026-12-23T14:11:32+00:00",
  "people": [
   {
    "name": "Mengzhao Chen",
@@ -371,7 +371,14 @@
    "url": "https://kyriemao.github.io/",
    "desc": "Researcher at JD Retail",
    "section": "🤖 LLM & Agent",
-   "fields": null
+   "fields": {
+    "title": "Kelong Mao (毛科龙)",
+    "meta": "Kelong Mao — Senior Research Engineer at JD.com, leading LLM post-training for JD",
+    "h1": [
+     "Kelong Mao 毛科龙"
+    ],
+    "intro": "Kelong Mao (毛科龙) About I'm a senior research engineer at JD.com, having joined through JD's TGT program. I lead the post-training team in the Consumer AI Technology Department, where we build JD Retail's consumer-facing AI agent. Previously, I received my Ph.D. from the Gaoling School of Artificial Intelligence , Renmin University of China, in 2025, where I was fortunate to be advised by Prof. Zhicheng Dou . I received my M.Eng. and B.Eng. degrees in Computer Science from Tsinghua University (20"
+   }
   },
   {
    "name": "Zihan Qiu",
@@ -495,14 +502,7 @@
    "url": "https://wuyuhan3z.github.io/#beyond",
    "desc": "Researcher at DeepSeek",
    "section": "🤖 LLM & Agent",
-   "fields": {
-    "title": "Yuhan Wu - Yuhan Wu (吴钰晗)",
-    "meta": "",
-    "h1": [
-     "Yuhan Wu"
-    ],
-    "intro": "Yuhan Wu - Yuhan Wu (吴钰晗) Skip to content × Yuhan Wu I work on LLM post-training as part of DeepSeek's CodeMath team. Explore my work Work DeepSeek Education Peking University Based in Beijing, China 01 / Work DeepSeek. I work on LLM post-training as part of DeepSeek's CodeMath team. Since joining the team in February 2025, my work has spanned STEM reasoning, search agents, RL algorithm optimization, and the evaluation of code agents and generation of training data. Selected model releases DeepS"
-   }
+   "fields": null
   },
   {
    "name": "Heming Xia",
@@ -848,7 +848,7 @@
      "Projects",
      "Publications"
     ],
-    "intro": "JIN YEYING Jin Yeying CV | 简历 Follow jinyeying@u.nus.edu Google Scholar X (Twitter) GitHub Yeying Lab LinkedIn DBLP ORCID Zhihu Xiaohongshu I am a Staff Researcher at Tencent , where I serve as Research Lead for World Models, Agentic AI, and AIGC for Games. I am also Adjunct Faculty at the National University of Singapore (NUS), Department of Electrical and Computer Engineering (ECE) . I lead Yeying Lab , with . I received my Ph.D. from NUS ECE, supervised by Prof. Robby T. Tan , and previously "
+    "intro": "JIN YEYING Jin Yeying CV | 简历 Follow jinyeying715@gmail.com Google Scholar X (Twitter) GitHub Yeying Lab LinkedIn DBLP ORCID Zhihu Xiaohongshu I am a Staff Researcher at Tencent , where I serve as Research Lead for World Models, Agentic AI, and AIGC for Games. I am also Adjunct Faculty at the National University of Singapore (NUS), Department of Electrical and Computer Engineering (ECE) . I lead Yeying Lab , with . I received my Ph.D. from NUS ECE, supervised by Prof. Robby T. Tan , and previous"
    }
   },
   {
@@ -857,10 +857,12 @@
    "desc": "Researcher at Ant Group",
    "section": "🎨 Multi-modal AI",
    "fields": {
-    "title": "Wuyang Li",
-    "meta": "",
-    "h1": [],
-    "intro": "Wuyang Li Staff Research Engineer · Ant Group Wuyang LI I am a Staff Research Engineer at Ant Group (June 16, 2026 – Present). I build stable and trustworthy multimodal intelligence that connects perception and generation across domains, modalities, and real-world settings. My research spans open-world and 3D perception, video and world generation, and AI for science, with the long-term goal of enabling general-purpose AI for digital life, autonomy, healthcare, and scientific discovery. My own a"
+    "title": "Wuyang Li — Staff Research Scientist at Ant Group",
+    "meta": "Wuyang Li, Staff Research Scientist at Ant Group. Research on Stable AI, from perception and spatial understanding to long video generation. Toward Omni-Stability in a changing world. Publications, projects and CV.",
+    "h1": [
+     "Wuyang Li ."
+    ],
+    "intro": "Wuyang Li — Staff Research Scientist at Ant Group Skip to research World's Top 2% Scientists 2026 Wuyang Li . Staff Research Scientist at Ant Group I study Stable AI . My goal is Omni-Stability across what machines perceive, understand, and create. Explore research CV Point cloud Research overview AI Stability How do we find order in a changing world and use it to create something new? The world AI models F = G m 1 m 2 r 2 Stable Perception An apple falls. A ball arcs. Tides rise. Stable Underst"
    }
   },
   {
@@ -1098,7 +1100,7 @@
     "h1": [
      "Chongjie Ye"
     ],
-    "intro": "Chongjie Ye | Senior Member of Technical Staff at AMD About Me I am a Senior Member of Technical Staff at AMD. I was previously a Member of Technical Staff at World Labs , which AMD acquired. I study how to turn a few photos or a short video into a place you can move through in real time. I received my Ph.D. and bachelor’s degree from The Chinese University of Hong Kong, Shenzhen , where I was advised by Prof. Xiaoguang Han . I want to build worlds we can shape together as easily as kids invent "
+    "intro": "Chongjie Ye | Senior Member of Technical Staff at AMD About I am a Senior Member of Technical Staff at AMD. I was previously a Member of Technical Staff at World Labs , which AMD acquired. I study how to turn a few photos or a short video into a place you can move through in real time. I received my Ph.D. and bachelor’s degree from The Chinese University of Hong Kong, Shenzhen , where I was advised by Prof. Xiaoguang Han . I want to build worlds we can shape together as easily as kids invent gam"
    }
   },
   {
