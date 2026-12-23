@@ -150,9 +150,14 @@ date: 2026-03-30
       <div class="tgt-team">
         <div class="tgt-team-l">
           <div class="tgt-on">Ads Group</div>
-          <div class="tgt-od">广告场景的生成式建模，覆盖个性化广告图文生成与多主体视频生成。</div>
+          <div class="tgt-od">广告场景的生成式建模与推荐 Agent，覆盖个性化广告图文生成、多主体视频生成与 LLM 推荐记忆。</div>
         </div>
         <div class="tgt-papers">
+          <a class="tgt-p" href="https://arxiv.org/abs/2612.34311" target="_blank">
+            <span class="tgt-pt"><strong>MemVista</strong>: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents</span>
+            <span class="tgt-pv">arXiv 2612.34311<br><span style="opacity:.65">Dec 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2605.12138" target="_blank">
             <span class="tgt-pt"><strong>Uni-AdGen</strong> — Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models</span>
             <span class="tgt-pv">CVPR 2026<br><span style="opacity:.65">May 2026</span></span>
