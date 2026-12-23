@@ -207,6 +207,11 @@ date: 2026-03-30
           </a>
           <details class="tgt-fold">
             <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2610.13474" target="_blank">
+            <span class="tgt-pt"><strong>CompileMask</strong>: Bridging the Gap Between Expressiveness and Efficiency in Attention Masking</span>
+            <span class="tgt-pv">arXiv 2610.13474<br><span style="opacity:.65">Oct 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
             <a class="tgt-p" href="https://arxiv.org/abs/2609.36433" target="_blank">
             <span class="tgt-pt"><strong>RA-CFGCache</strong>: From Branch-Level Criteria to Guided-Risk Control under Classifier-Free Guidance</span>
             <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Sep 2026</span></span>
@@ -318,7 +323,7 @@ date: 2026-03-30
       <div class="tgt-team">
         <div class="tgt-team-l">
           <div class="tgt-on">Oxygen AIGC</div>
-          <div class="tgt-od">电商场景的多模态生成与理解，覆盖虚拟试衣、分层图像编辑、多模态评测与多教师蒸馏后训练。</div>
+          <div class="tgt-od">电商场景的多模态生成与理解，覆盖虚拟试衣、分层图像编辑、多模态奖励模型、多模态评测与多教师蒸馏后训练。</div>
         </div>
         <div class="tgt-papers">
           <a class="tgt-p" href="https://arxiv.org/abs/2612.23617" target="_blank">
@@ -329,6 +334,21 @@ date: 2026-03-30
           <a class="tgt-p" href="https://arxiv.org/abs/2612.16321" target="_blank">
             <span class="tgt-pt"><strong>JoyAI-Retail-VL</strong>: E-Commerce Native Multimodal Foundation Models</span>
             <span class="tgt-pv">arXiv 2612.16321<br><span style="opacity:.65">Dec 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2611.37703" target="_blank">
+            <span class="tgt-pt"><strong>CoT-Factory</strong>: Synthesizing the Missing Reasoning in Agent Trajectories</span>
+            <span class="tgt-pv">arXiv 2611.37703<br><span style="opacity:.65">Nov 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2611.34446" target="_blank">
+            <span class="tgt-pt"><strong>PreserveReward</strong>: Reliable Consistency Reward Modeling for Image Editing via Dual-Teacher On-Policy Self-Distillation</span>
+            <span class="tgt-pv">arXiv 2611.34446<br><span style="opacity:.65">Nov 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
+          <a class="tgt-p" href="https://arxiv.org/abs/2609.13259" target="_blank">
+            <span class="tgt-pt"><strong>TryOnReward</strong>: Learning Foveated Consistency for Reinforcement Fine-Tuning of Virtual Try-On</span>
+            <span class="tgt-pv">arXiv 2609.13259<br><span style="opacity:.65">Sep 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2610.24738" target="_blank">
