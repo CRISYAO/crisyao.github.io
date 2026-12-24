@@ -336,21 +336,6 @@ date: 2026-03-30
             <span class="tgt-pv">arXiv 2612.16321<br><span style="opacity:.65">Dec 2026</span></span>
             <span class="tgt-pr rank-n">预印本</span>
           </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2611.37703" target="_blank">
-            <span class="tgt-pt"><strong>CoT-Factory</strong>: Synthesizing the Missing Reasoning in Agent Trajectories</span>
-            <span class="tgt-pv">arXiv 2611.37703<br><span style="opacity:.65">Nov 2026</span></span>
-            <span class="tgt-pr rank-n">预印本</span>
-          </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2611.34446" target="_blank">
-            <span class="tgt-pt"><strong>PreserveReward</strong>: Reliable Consistency Reward Modeling for Image Editing via Dual-Teacher On-Policy Self-Distillation</span>
-            <span class="tgt-pv">arXiv 2611.34446<br><span style="opacity:.65">Nov 2026</span></span>
-            <span class="tgt-pr rank-n">预印本</span>
-          </a>
-          <a class="tgt-p" href="https://arxiv.org/abs/2609.13259" target="_blank">
-            <span class="tgt-pt"><strong>TryOnReward</strong>: Learning Foveated Consistency for Reinforcement Fine-Tuning of Virtual Try-On</span>
-            <span class="tgt-pv">arXiv 2609.13259<br><span style="opacity:.65">Sep 2026</span></span>
-            <span class="tgt-pr rank-n">预印本</span>
-          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2610.24738" target="_blank">
             <span class="tgt-pt"><strong>LayerEditor</strong>: Editing Images into Reusable Layers via Compositional Edit-Prior Distillation</span>
             <span class="tgt-pv">ICLR 2027<br><span style="opacity:.65">Oct 2026</span></span>
@@ -363,6 +348,21 @@ date: 2026-03-30
           </a>
           <details class="tgt-fold">
             <summary>More papers</summary>
+            <a class="tgt-p" href="https://arxiv.org/abs/2611.37703" target="_blank">
+            <span class="tgt-pt"><strong>CoT-Factory</strong>: Synthesizing the Missing Reasoning in Agent Trajectories</span>
+            <span class="tgt-pv">arXiv 2611.37703<br><span style="opacity:.65">Nov 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
+            <a class="tgt-p" href="https://arxiv.org/abs/2611.34446" target="_blank">
+            <span class="tgt-pt"><strong>PreserveReward</strong>: Reliable Consistency Reward Modeling for Image Editing via Dual-Teacher On-Policy Self-Distillation</span>
+            <span class="tgt-pv">arXiv 2611.34446<br><span style="opacity:.65">Nov 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
+            <a class="tgt-p" href="https://arxiv.org/abs/2609.13259" target="_blank">
+            <span class="tgt-pt"><strong>TryOnReward</strong>: Learning Foveated Consistency for Reinforcement Fine-Tuning of Virtual Try-On</span>
+            <span class="tgt-pv">arXiv 2609.13259<br><span style="opacity:.65">Sep 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
             <a class="tgt-p" href="https://arxiv.org/abs/2607.00920" target="_blank">
             <span class="tgt-pt"><strong>GMO-E²DIT</strong>: Grounded Multi-Operation Editing for E-Commerce Images</span>
             <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Jul 2026</span></span>
