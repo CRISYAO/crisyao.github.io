@@ -326,6 +326,11 @@ date: 2026-03-30
           <div class="tgt-od">电商场景的多模态生成与理解，覆盖虚拟试衣、分层图像编辑、多模态奖励模型、多模态评测与多教师蒸馏后训练。</div>
         </div>
         <div class="tgt-papers">
+          <a class="tgt-p" href="https://arxiv.org/abs/2612.38695" target="_blank">
+            <span class="tgt-pt"><strong>CacheFlow</strong>: Unifying Step Distillation and Feature Caching for Few-Step Generation</span>
+            <span class="tgt-pv">arXiv 2612.38695<br><span style="opacity:.65">Dec 2026</span></span>
+            <span class="tgt-pr rank-n">预印本</span>
+          </a>
           <a class="tgt-p" href="https://arxiv.org/abs/2612.23617" target="_blank">
             <span class="tgt-pt"><strong>Dual Teacher OPC</strong> — Dual Teacher On-Policy Correction for Multi-Image Fine-Tuning</span>
             <span class="tgt-pv">arXiv 2612.23617<br><span style="opacity:.65">Dec 2026</span></span>
