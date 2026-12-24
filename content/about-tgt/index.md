@@ -298,8 +298,8 @@ date: 2026-03-30
             <summary>More papers</summary>
             <a class="tgt-p" href="https://arxiv.org/abs/2610.34949" target="_blank">
             <span class="tgt-pt"><strong>Info-GRPO</strong> — Correlation-Aware Exploration for Long-Trace Reasoning</span>
-            <span class="tgt-pv">NeurIPS 2026<br><span style="opacity:.65">Oct 2026</span></span>
-            <span class="tgt-pr rank-a">CCF-A</span>
+            <span class="tgt-pv">NeurIPS 2026 Workshop<br><span style="opacity:.65">Oct 2026</span></span>
+            <span class="tgt-pr rank-n">Workshop</span>
           </a>
             <a class="tgt-p" href="https://arxiv.org/abs/2605.13213" target="_blank">
             <span class="tgt-pt"><strong>HAM³</strong>: Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning</span>
